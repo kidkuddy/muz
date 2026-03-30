@@ -16,7 +16,7 @@ Check if the venv exists. If not, create it:
 cd /Users/niemand/Desktop/muz
 python3.13 -m venv venv
 source venv/bin/activate
-pip install -r requirements.txt
+pip install -r analyzer/requirements.txt
 ```
 
 ## Usage
@@ -34,7 +34,7 @@ Run the analysis script:
 ```bash
 cd /Users/niemand/Desktop/muz
 source venv/bin/activate
-python analyze.py <file1> [file2] --output-dir ./output
+python analyzer/analyze.py <file1> [file2] --output-dir ./output
 ```
 
 The script takes 2-5 minutes per track (stem separation is the bottleneck). Inform the user it will take a moment.
