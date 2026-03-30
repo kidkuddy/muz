@@ -1,0 +1,6 @@
+venv/
+output/
+tracks/
+__pycache__/
+*.pyc
+.DS_Store
