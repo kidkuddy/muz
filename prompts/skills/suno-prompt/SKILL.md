@@ -32,7 +32,7 @@ These are measured facts about v4.5 behavior, not opinions:
 
 ### What v4.5 does well
 - Electronic/EDM/dance genres
-- Recognizes major artist references (Weeknd, SZA, Doja Cat, Drake, Billie Eilish)
+- Responds well to genre/subgenre descriptors and sonic adjectives
 - Four-on-the-floor kick patterns
 - Basic trap production (808, hi-hats)
 - Consistent BPM detection (usually locks to one tempo)
@@ -49,7 +49,7 @@ v4.5 has erratic BPM interpretation:
 ### Style Prompt Strategy
 
 1. **Lead with genre + subgenre** — be specific but use common genres v4.5 knows
-2. **Name 2-3 major artists** as reference points — these are the strongest anchors
+2. **Do NOT use artist names** — Suno filters and replaces them on submission. Instead, describe the sound/vibe: "dreamy falsetto R&B", "aggressive chaotic rap", "sultry neo-soul", "dark minimal synth-pop". Be specific about the *sound*, not who makes it.
 3. **Compensate for dullness** — include at least 3 brightness keywords:
    - "bright", "crisp", "airy", "shimmering", "sparkling", "hi-fi", "crystal clear"
 4. **Fight the reverb** — always include:
@@ -60,7 +60,8 @@ v4.5 has erratic BPM interpretation:
    - "clean centered mix", "tight stereo image", "mono-compatible"
 7. **Push loudness/mastering**:
    - "mastered loud and bright", "punchy mix", "radio-ready"
-8. **Do NOT include**:
+8. **Always specify melodic/sung vocal delivery** — user hates non-melodic rap cadence. Use "melodic singing", "sung vocal", "melodic delivery". Only use rap delivery if the user explicitly asks for rap or the genre demands it (rock/pop spoken sections are fine).
+9. **Do NOT include**:
    - Vocoder requests (v4.5 ignores them)
    - Delay/echo effect requests (v4.5 never generates them)
    - Beat switches or tempo changes (v4.5 can't do them)
@@ -88,7 +89,7 @@ Always output in this exact format:
 
 ```
 ## Style Prompt
-[style text — under 1000 chars]
+[style text — under 1000 chars, SINGLE LINE no line breaks — must be easy to copy-paste]
 
 ## Lyrics
 [lyrics text — under 5000 chars]
