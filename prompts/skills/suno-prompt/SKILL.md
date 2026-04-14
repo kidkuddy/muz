@@ -74,14 +74,35 @@ v4.5 has erratic BPM interpretation:
    - v4.5 stretches content 50-120%, so ~30 seconds of singable content → 50-70 seconds output
    - More lyrics = longer, more meandering output
 2. **Use section tags**: `[Intro]`, `[Verse]`, `[Hook]` or `[Chorus]`, `[Outro]`
-3. **Include vocal delivery cues in parentheses**:
-   - `(whispered, close)`, `(breathy, falsetto)`, `(spoken)`, `(bright, catchy, doubled vocals)`
-   - Keep these short — v4.5 sometimes reads them aloud if too verbose
-4. **Give the hook a repetitive anchor** — a repeated phrase v4.5 can latch onto
-5. **Do NOT include**:
-   - Timestamps (0:00-0:08) — v4.5 ignores them
-   - Instrument cues in lyrics ([808 drops, synth arpeggios]) — put these in style prompt
-   - Production notes longer than a few words
+   - Can combine mood with section: `[Whispered Verse]`, `[Spoken Word]`
+   - Available structure tags: `[Break]`, `[Interlude]`, `[Drop]`, `[Breakdown]`, `[Fade Out]`, `[Fade In]`
+   - Instrumental tags: `[Instrumental]`, `[Guitar Solo]`, `[Piano Solo]`, `[Drum Solo]`
+   - Vocal mode tags: `[Spoken Word]`, `[Choir]`, `[Harmonies]`, `[Duet]`
+3. **Parentheses `()` are VOCALIZED** — Suno sings/speaks them. Two uses:
+   - **Delivery cues** at start of line: `(whispered)`, `(belted)`, `(falsetto)` — keep SHORT (2-3 words max) or v4.5 reads them verbatim as lyrics
+   - **Adlibs/background vocals** inline after lyrics: `I'm still here (still here)`, `That's elite (that's elite)`, `Walked away (nah)` — these get rendered as a second vocal layer or echo
+   - Never put long production notes in parentheses — they'll be sung
+4. **ALL CAPS = louder/more intense delivery**:
+   - Use for climactic moments: `I'M NEVER LOOKING BACK!`
+   - Don't overuse — save for final chorus or peak emotional lines
+5. **Stretched vowels and hyphens = sustained notes**:
+   - `lo-ove`, `yeaaah`, `sooo-long`, `fee-eel` — extends the vocal note
+   - Use sparingly for emotional emphasis
+6. **Ellipses `...` = trailing pause/linger**:
+   - `watching the lights...` — creates a fading, lingering feel
+   - Good for outros and emotional moments
+7. **Em dashes `—` = dramatic micro-pause mid-line**:
+   - `I ran—and then I stopped` — creates a breath/break in delivery
+8. **Asterisks `* *` = sound effects** (unreliable but worth trying):
+   - `*thunder*`, `*crowd cheering*`, `*static*` — Suno attempts to generate the sound
+   - Not consistent — treat as a bonus, not a guarantee
+9. **Give the hook a repetitive anchor** — a repeated phrase v4.5 can latch onto
+10. **Do NOT include**:
+    - Timestamps (0:00-0:08) — v4.5 ignores them
+    - Instrument cues in lyrics ([808 drops, synth arpeggios]) — put these in style prompt
+    - Production notes longer than a few words
+    - Brackets `[]` in the Style box — only in Lyrics
+    - Contradictory vocal cues ("whispered belting") — describe an arc instead
 
 ## Output Format
 
