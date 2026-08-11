@@ -1,0 +1,45 @@
+## Style Prompt
+nu-disco funk revival, female powerhouse vocal, bright groovy bassline, crisp hi-hats, shimmering Rhodes keys, dry vocals, close-mic'd, punchy four-on-the-floor kick, layered harmonies on hook, stacked vocals, airy synth stabs, tight stereo image, mastered loud and bright, radio-ready, melodic singing, soaring belted chorus, sassy delivery, retro-modern production, sparkling top end, clean centered mix, uptempo danceable groove
+
+## Lyrics
+[Intro]
+[bright, groovy, building bass]
+
+[Verse]
+Fluorescent lights humming like a funeral
+My inbox full of things that don't matter at all
+Smile at strangers, nod like I'm functional
+Counting every minute on this cubicle wall
+
+[Hook]
+[soaring, belted, doubled vocals]
+I hate my life but the beat won't let me stop
+Spinning in my chair till the clock hits five o'clock
+Somebody save me from this fluorescent hell
+But until then I'll dance it off, oh well
+
+[Verse 2]
+[sassy, rhythmic]
+Boss said "circle back" for the fifteenth time
+If I hear "synergy" I'm committing a crime
+Three PM feels like it's been three PM for years
+Pour one out for my dreams, hold the tears
+
+[Hook]
+[bigger, more layered]
+I hate my life but the beat won't let me stop
+Spinning in my chair till the clock hits five o'clock
+Somebody save me from this fluorescent hell
+But until then I'll dance it off, oh well
+
+[Outro]
+[spoken, deadpan]
+Four fifty-nine... four fifty-nine... four fifty-nine...
+[belted, explosive]
+FIVE!
+
+## Notes
+- Expected duration: ~2:20-2:50
+- Key tuning decisions: nu-disco/funk because it forces groove even with cynical lyrics — the contrast IS the hook. Female powerhouse vocal to sell the "I hate this but I'm still standing" energy. Kept it sassy, not sad.
+- What to listen for: whether the bass groove locks in, whether the spoken deadpan outro lands before the belted "FIVE", and if the verse-to-hook energy shift hits
+- Run count recommendation: 3-4 runs — the funk bass and spoken outro are coin-flips on v4.5

@@ -47,8 +47,12 @@ def time_format(seconds):
     return f"{int(m)}:{s:05.2f}"
 
 
-def load_audio(path, sr=22050):
-    """Load audio file, return mono and stereo versions."""
+def load_audio(path, sr=44100):
+    """Load audio file, return mono and stereo versions.
+
+    sr=44100 so frequency-balance covers the real top octave (Suno masters are 44.1k).
+    At the old 22050 default, Nyquist was 11k so 'air (12-20k)' always read -100 (an artifact,
+    not the master). ponytail: 44.1k roughly doubles FFT work but analysis is on-demand now."""
     print(f"  Loading {path}...")
     y_mono, sr_out = librosa.load(path, sr=sr, mono=True)
     y_stereo, _ = librosa.load(path, sr=sr, mono=False)
@@ -134,14 +138,27 @@ def separate_stems(audio_path, output_dir):
     tmp_dir = tempfile.mkdtemp(prefix="demucs_")
 
     try:
+        # Route demucs to the Apple GPU (MPS) if present — on CPU the htdemucs model
+        # runs >10min/track and hits the timeout, which zeroed out all vocal analysis.
+        device = "cpu"
+        try:
+            import torch
+            if torch.backends.mps.is_available():
+                device = "mps"
+            elif torch.cuda.is_available():
+                device = "cuda"
+        except Exception:
+            pass
         cmd = [
             sys.executable, "-m", "demucs",
             "--two-stems", "vocals",
+            "-d", device,
             "-o", tmp_dir,
             "--mp3",
             str(audio_path)
         ]
-        result = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+        print(f"  demucs device: {device}")
+        result = subprocess.run(cmd, capture_output=True, text=True, timeout=900)
         if result.returncode != 0:
             print(f"  Demucs stderr: {result.stderr}")
             # Try to find output anyway
@@ -831,8 +848,13 @@ def generate_comparison(summary_a, summary_b, output_dir):
 
 # ── Main Pipeline ────────────────────────────────────────────────────────────
 
-def analyze_single(audio_path, output_dir, prefix=""):
-    """Run full analysis on a single audio file."""
+def analyze_single(audio_path, output_dir, prefix="", do_vocals=False):
+    """Run analysis on a single audio file.
+
+    do_vocals=False (default) is FAST mode (~4s): BPM, key, dynamics, frequency balance,
+    stereo. Skips demucs stem separation, which on this machine runs ~10x slower than
+    realtime and times out even on a 90s trim — so vocal timeline/effects/layers are opt-in
+    (--vocals) only, for a box where demucs actually works."""
     p = prefix + "_" if prefix else ""
     audio_path = str(audio_path)
 
@@ -864,14 +886,17 @@ def analyze_single(audio_path, output_dir, prefix=""):
     stereo = analyze_stereo_width(y_stereo, sr,
                                    os.path.join(output_dir, f"{p}stereo_width.png"))
 
-    # Stem separation
-    vocals_path, instrumental_path, tmp_dir = separate_stems(audio_path, output_dir)
-
+    # Stem separation (opt-in: demucs is unusably slow on this machine)
     vocal_events = []
     vocal_onsets = []
     vocal_effects = {}
     chop_regions = []
     harmonic_layers = {}
+    tmp_dir = None
+
+    vocals_path = instrumental_path = None
+    if do_vocals:
+        vocals_path, instrumental_path, tmp_dir = separate_stems(audio_path, output_dir)
 
     if vocals_path:
         y_vocals, _, sr_v, _ = load_audio(vocals_path)
@@ -941,13 +966,15 @@ def main():
     parser = argparse.ArgumentParser(description="Music production analyzer")
     parser.add_argument("files", nargs="+", help="Audio file(s) to analyze (1 or 2)")
     parser.add_argument("--output-dir", default="./output", help="Output directory")
+    parser.add_argument("--vocals", action="store_true",
+                        help="Also run demucs vocal separation (SLOW/unreliable on this machine — opt-in)")
     args = parser.parse_args()
 
     output_dir = os.path.abspath(args.output_dir)
     os.makedirs(output_dir, exist_ok=True)
 
     if len(args.files) == 1:
-        summary = analyze_single(args.files[0], output_dir)
+        summary = analyze_single(args.files[0], output_dir, do_vocals=args.vocals)
         summary_path = os.path.join(output_dir, "summary.json")
         with open(summary_path, "w") as f:
             json.dump(summary, f, indent=2)
@@ -957,8 +984,8 @@ def main():
         print(f"{'='*60}")
 
     elif len(args.files) == 2:
-        summary_a = analyze_single(args.files[0], output_dir, prefix="A")
-        summary_b = analyze_single(args.files[1], output_dir, prefix="B")
+        summary_a = analyze_single(args.files[0], output_dir, prefix="A", do_vocals=args.vocals)
+        summary_b = analyze_single(args.files[1], output_dir, prefix="B", do_vocals=args.vocals)
 
         # Save individual summaries
         for label, s in [("A", summary_a), ("B", summary_b)]:

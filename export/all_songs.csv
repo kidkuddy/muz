@@ -1,0 +1,358 @@
+n,title,model,created,duration_s,plays,likes,public,id,audio_url
+1,Favela,chirp-auk,2026-07-02,181.4,4,0,True,de9cef45-37d0-494f-9fda-cf3889a99b9f,https://cdn1.suno.ai/de9cef45-37d0-494f-9fda-cf3889a99b9f.mp3
+2,Funky,chirp-auk,2026-07-02,172.8,2,0,True,6306d527-7c5e-4e38-9246-1dda05113b2f,https://cdn1.suno.ai/6306d527-7c5e-4e38-9246-1dda05113b2f.mp3
+3,Ghost in the Grid,chirp-auk,2026-07-02,202.5,2,0,False,40b1fa2f-c1e2-43ff-aec5-f27e7a83418c,https://cdn1.suno.ai/40b1fa2f-c1e2-43ff-aec5-f27e7a83418c.mp3
+4,Ghost in the Grid,chirp-auk,2026-07-02,184.1,1,0,False,3cd164b1-3b5c-4a87-873e-9857a01089bd,https://cdn1.suno.ai/3cd164b1-3b5c-4a87-873e-9857a01089bd.mp3
+5,Psylocke,chirp-auk,2026-07-02,227.5,10,0,True,0d3aae25-3ea1-411f-8f4a-9d542a88e2cb,https://cdn1.suno.ai/0d3aae25-3ea1-411f-8f4a-9d542a88e2cb.mp3
+6,Neon Katana,chirp-auk,2026-07-02,184.2,4,0,True,042df9af-0d89-491f-a3a1-b1656565e509,https://cdn1.suno.ai/042df9af-0d89-491f-a3a1-b1656565e509.mp3
+7,Porcelain,chirp-auk,2026-07-02,219.5,1,0,False,d5a370cf-e448-45d0-b525-9a30efc1e479,https://cdn1.suno.ai/d5a370cf-e448-45d0-b525-9a30efc1e479.mp3
+8,Porcelain,chirp-auk,2026-07-02,185.0,1,0,False,aa914f13-84b6-44a9-8c88-287627b40085,https://cdn1.suno.ai/aa914f13-84b6-44a9-8c88-287627b40085.mp3
+9,Encore,chirp-auk,2026-07-02,171.4,1,0,False,e146b389-b12a-4f0a-8a44-cb970d7cb84e,https://cdn1.suno.ai/e146b389-b12a-4f0a-8a44-cb970d7cb84e.mp3
+10,Encore,chirp-auk,2026-07-02,170.3,1,0,False,f18a1094-739d-42c8-af41-51d81c0bf145,https://cdn1.suno.ai/f18a1094-739d-42c8-af41-51d81c0bf145.mp3
+11,Quiet,chirp-auk,2026-07-02,203.0,3,0,False,60a5a273-15f1-4f1e-87a0-376a0077b77b,https://cdn1.suno.ai/60a5a273-15f1-4f1e-87a0-376a0077b77b.mp3
+12,Quiet,chirp-auk,2026-07-02,152.1,6,0,False,71eba71c-d295-4ecf-99d2-db9a820f358f,https://cdn1.suno.ai/71eba71c-d295-4ecf-99d2-db9a820f358f.mp3
+13,Ghostlight,chirp-auk,2026-06-29,179.4,18,0,True,7134ca90-f299-4c78-b54e-30a34df4389d,https://cdn1.suno.ai/7134ca90-f299-4c78-b54e-30a34df4389d.mp3
+14,Everywhere,chirp-auk,2026-06-29,178.3,10,0,True,ad365930-88ae-4b85-837e-abba6dfbf3d7,https://cdn1.suno.ai/ad365930-88ae-4b85-837e-abba6dfbf3d7.mp3
+15,Headlights,chirp-auk,2026-06-29,225.0,4,0,True,e2d27af5-76b3-4755-82b0-8903fe5dc55c,https://cdn1.suno.ai/e2d27af5-76b3-4755-82b0-8903fe5dc55c.mp3
+16,Rearview,chirp-auk,2026-06-29,233.3,4,0,True,f973ec8c-f2c5-4b71-93e0-26b89690e6ba,https://cdn1.suno.ai/f973ec8c-f2c5-4b71-93e0-26b89690e6ba.mp3
+17,Comedown City,chirp-auk,2026-06-29,259.5,3,0,False,0fdd5d23-7067-44ec-b536-64379af321fc,https://cdn1.suno.ai/0fdd5d23-7067-44ec-b536-64379af321fc.mp3
+18,Comedown City,chirp-auk,2026-06-29,245.9,2,0,False,ab4180f5-5fd7-46fd-b040-4e851a16a6e0,https://cdn1.suno.ai/ab4180f5-5fd7-46fd-b040-4e851a16a6e0.mp3
+19,Counterfeit Crown,chirp-auk,2026-06-24,191.3,2,0,False,1acc3ec9-5e7c-44d7-a598-d026442c01c2,https://cdn1.suno.ai/1acc3ec9-5e7c-44d7-a598-d026442c01c2.mp3
+20,Counterfeit Crown,chirp-auk,2026-06-24,204.0,2,0,False,953208d5-ec66-493c-bae8-99a3189c5a46,https://cdn1.suno.ai/953208d5-ec66-493c-bae8-99a3189c5a46.mp3
+21,Move When I Move,chirp-auk,2026-06-24,240.0,1,0,False,3936533c-3a7c-4224-9c56-1b67614d5e4b,https://cdn1.suno.ai/3936533c-3a7c-4224-9c56-1b67614d5e4b.mp3
+22,Move When I Move,chirp-auk,2026-06-24,193.0,0,0,False,f1263d76-7c96-47b7-a532-55a57385e69d,https://cdn1.suno.ai/f1263d76-7c96-47b7-a532-55a57385e69d.mp3
+23,Adrenaline,chirp-auk,2026-06-24,240.0,2,0,False,3c0dfcc8-2217-4e5e-9e81-8ab199b83f25,https://cdn1.suno.ai/3c0dfcc8-2217-4e5e-9e81-8ab199b83f25.mp3
+24,Adrenaline,chirp-auk,2026-06-24,221.2,2,0,False,15ebfbcc-b6fb-4fd9-b801-1e94799e3355,https://cdn1.suno.ai/15ebfbcc-b6fb-4fd9-b801-1e94799e3355.mp3
+25,Nobody Holds the Keys,chirp-auk,2026-06-24,209.7,0,0,False,bcab1f50-97d5-4759-945b-60c5d8f762ba,https://cdn1.suno.ai/bcab1f50-97d5-4759-945b-60c5d8f762ba.mp3
+26,Nobody Holds the Keys,chirp-auk,2026-06-24,178.9,0,0,False,f4af7c72-a95a-4479-9233-281b1c8e81fa,https://cdn1.suno.ai/f4af7c72-a95a-4479-9233-281b1c8e81fa.mp3
+27,Fata Morgana,chirp-auk,2026-06-22,164.1,1,0,False,99cd1b28-c7a7-4a96-94a2-85ce70862d65,https://cdn1.suno.ai/99cd1b28-c7a7-4a96-94a2-85ce70862d65.mp3
+28,Fata Morgana,chirp-auk,2026-06-22,158.0,2,0,False,5bc96711-b8c1-492d-9b0d-abc2639b2a22,https://cdn1.suno.ai/5bc96711-b8c1-492d-9b0d-abc2639b2a22.mp3
+29,Needle Drop,chirp-auk,2026-06-22,124.6,1,0,False,29530052-d914-4e31-a87c-0560671d821d,https://cdn1.suno.ai/29530052-d914-4e31-a87c-0560671d821d.mp3
+30,Needle Drop,chirp-auk,2026-06-22,160.0,2,0,False,033ce025-d7b3-4842-b0b0-2cf2055f0ab9,https://cdn1.suno.ai/033ce025-d7b3-4842-b0b0-2cf2055f0ab9.mp3
+31,Needle Drop,chirp-auk,2026-06-22,159.8,3,0,False,637770db-c5d7-4d9d-9de3-2c97333715b6,https://cdn1.suno.ai/637770db-c5d7-4d9d-9de3-2c97333715b6.mp3
+32,Quiet,chirp-auk,2026-06-22,139.8,18,0,True,112acaa9-2ff0-4795-8af8-f5d4acf9352e,https://cdn1.suno.ai/112acaa9-2ff0-4795-8af8-f5d4acf9352e.mp3
+33,Saint Crashes,chirp-auk,2026-06-15,163.7,3,0,False,eba0bd19-9210-446e-bfd1-285abfb8dce8,https://cdn1.suno.ai/eba0bd19-9210-446e-bfd1-285abfb8dce8.mp3
+34,Saint Crashes,chirp-auk,2026-06-15,142.5,0,0,False,a6231627-546b-4c4e-bc8d-08c57b928683,https://cdn1.suno.ai/a6231627-546b-4c4e-bc8d-08c57b928683.mp3
+35,Cowbell Candy Tongue,chirp-auk,2026-06-15,144.4,0,0,False,aedcfca6-a7d9-40a9-a72b-a104f96b4706,https://cdn1.suno.ai/aedcfca6-a7d9-40a9-a72b-a104f96b4706.mp3
+36,Wasabi,chirp-auk,2026-06-15,145.5,5,0,True,d57e9004-d63e-4c75-812b-e533323f84d2,https://cdn1.suno.ai/d57e9004-d63e-4c75-812b-e533323f84d2.mp3
+37,Sugar Crash,chirp-auk,2026-06-15,134.3,4,0,True,6ec16738-fd10-469a-aeaf-5d4fda7ae708,https://cdn1.suno.ai/6ec16738-fd10-469a-aeaf-5d4fda7ae708.mp3
+38,Pastel,chirp-auk,2026-06-15,158.0,16,0,True,1eb34f05-4e8f-4854-80f0-6fa68dd3350e,https://cdn1.suno.ai/1eb34f05-4e8f-4854-80f0-6fa68dd3350e.mp3
+39,Kitchen Light,chirp-auk,2026-06-08,192.2,4,0,False,c895d279-68ed-49a3-be31-2032cc095e4f,https://cdn1.suno.ai/c895d279-68ed-49a3-be31-2032cc095e4f.mp3
+40,Kitchen Light,chirp-auk,2026-06-08,192.3,1,0,False,65a059fd-0172-4fbe-af32-979b3b5e0617,https://cdn1.suno.ai/65a059fd-0172-4fbe-af32-979b3b5e0617.mp3
+41,Kerosene Disco,chirp-auk,2026-06-08,168.9,1,0,False,93ca186e-540a-4555-8116-086b1c80ea36,https://cdn1.suno.ai/93ca186e-540a-4555-8116-086b1c80ea36.mp3
+42,Kerosene Disco,chirp-auk,2026-06-08,179.8,0,0,False,64571639-7fe0-492c-a5c2-8054e8de289c,https://cdn1.suno.ai/64571639-7fe0-492c-a5c2-8054e8de289c.mp3
+43,Sunlight Blade,chirp-auk,2026-06-04,180.0,0,0,False,ba0f5940-01e0-44e5-bbd6-ed717c60e5e6,https://cdn1.suno.ai/ba0f5940-01e0-44e5-bbd6-ed717c60e5e6.mp3
+44,Sunlight Blade,chirp-auk,2026-06-04,208.0,0,0,False,de076c71-61ec-4970-aa2b-9e3ffe2af7b1,https://cdn1.suno.ai/de076c71-61ec-4970-aa2b-9e3ffe2af7b1.mp3
+45,Across The Floor,chirp-auk,2026-06-04,199.6,0,0,False,d0ac8fc3-d4cf-47f6-9379-4a3b41c64b0d,https://cdn1.suno.ai/d0ac8fc3-d4cf-47f6-9379-4a3b41c64b0d.mp3
+46,Across The Floor,chirp-auk,2026-06-04,182.1,0,0,False,505384d6-f7bc-4019-b576-3dcc0bc85b00,https://cdn1.suno.ai/505384d6-f7bc-4019-b576-3dcc0bc85b00.mp3
+47,Cold Front,chirp-auk,2026-06-04,184.6,0,0,False,2d9deb76-f4e9-4143-810c-1e4eabf22cca,https://cdn1.suno.ai/2d9deb76-f4e9-4143-810c-1e4eabf22cca.mp3
+48,Cold Front,chirp-auk,2026-06-04,174.9,0,0,False,ea71ebb8-d7d0-4281-9d1b-98e31847ee64,https://cdn1.suno.ai/ea71ebb8-d7d0-4281-9d1b-98e31847ee64.mp3
+49,Zero in the Mirror,chirp-auk,2026-06-01,166.6,0,0,False,92829607-ae7a-45c4-bf59-31cbdd45048c,https://cdn1.suno.ai/92829607-ae7a-45c4-bf59-31cbdd45048c.mp3
+50,Zero in the Mirror,chirp-auk,2026-06-01,177.4,0,0,False,be479cd4-a23b-4657-870b-8fa7b67a0a28,https://cdn1.suno.ai/be479cd4-a23b-4657-870b-8fa7b67a0a28.mp3
+51,Kunoichi Mode,chirp-auk,2026-05-29,238.0,4,0,True,a12d9cda-66a5-4d4a-88ec-0774bdc8cf54,https://cdn1.suno.ai/a12d9cda-66a5-4d4a-88ec-0774bdc8cf54.mp3
+52,Neon Rain Name,chirp-auk,2026-05-29,180.4,2,0,False,a410ac33-0bba-489b-a2db-3c5c88ddddb9,https://cdn1.suno.ai/a410ac33-0bba-489b-a2db-3c5c88ddddb9.mp3
+53,Wire Halo,chirp-auk,2026-05-25,178.5,1,0,False,aeca835f-2c6f-4ef6-800c-db6bf2b79bd3,https://cdn1.suno.ai/aeca835f-2c6f-4ef6-800c-db6bf2b79bd3.mp3
+54,Wire Halo,chirp-auk,2026-05-25,236.8,0,0,False,0f7eb447-abb3-430b-ae2e-a8d59f5fa066,https://cdn1.suno.ai/0f7eb447-abb3-430b-ae2e-a8d59f5fa066.mp3
+55,Velvet Guillotine,chirp-auk,2026-05-25,188.6,1,0,False,c961100c-ba1b-48eb-a419-099a0cb29150,https://cdn1.suno.ai/c961100c-ba1b-48eb-a419-099a0cb29150.mp3
+56,Velvet Guillotine,chirp-auk,2026-05-25,236.8,1,0,False,fb4b79e1-51f5-41f3-a4a2-cd212741b317,https://cdn1.suno.ai/fb4b79e1-51f5-41f3-a4a2-cd212741b317.mp3
+57,Coals Countdown,chirp-auk,2026-05-25,240.0,2,0,False,30ebb9bd-7820-4400-9d9b-fb7289fcb3b1,https://cdn1.suno.ai/30ebb9bd-7820-4400-9d9b-fb7289fcb3b1.mp3
+58,Coals Countdown,chirp-auk,2026-05-25,250.0,2,0,False,7daaa1fd-d28f-4fe6-9fdc-be2e59259453,https://cdn1.suno.ai/7daaa1fd-d28f-4fe6-9fdc-be2e59259453.mp3
+59,Edge of the Proof,chirp-auk,2026-05-25,257.7,2,0,False,258ea574-1dbc-480c-8db5-71bcb8cba0ef,https://cdn1.suno.ai/258ea574-1dbc-480c-8db5-71bcb8cba0ef.mp3
+60,Edge of the Proof,chirp-auk,2026-05-25,243.2,1,0,False,e2e5f36f-b621-41e3-83bc-6d5bc10a0259,https://cdn1.suno.ai/e2e5f36f-b621-41e3-83bc-6d5bc10a0259.mp3
+61,Velvet Staircase,chirp-auk,2026-05-25,251.0,2,0,False,68f04723-b865-46e0-82a9-0103aa6f3334,https://cdn1.suno.ai/68f04723-b865-46e0-82a9-0103aa6f3334.mp3
+62,Dying Town,chirp-auk,2026-05-25,240.4,2,0,False,89f05ffd-5e37-469b-991b-a8ec1e62d462,https://cdn1.suno.ai/89f05ffd-5e37-469b-991b-a8ec1e62d462.mp3
+63,Dernier Signal,chirp-auk,2026-05-24,283.7,6,0,False,9d7dcfa0-4f5d-4356-a53d-e7fe5d98ba87,https://cdn1.suno.ai/9d7dcfa0-4f5d-4356-a53d-e7fe5d98ba87.mp3
+64,Dernier Signal,chirp-auk,2026-05-24,251.2,5,0,False,ec1b514d-45a8-4eba-82f2-c2c70006c7b0,https://cdn1.suno.ai/ec1b514d-45a8-4eba-82f2-c2c70006c7b0.mp3
+65,Wire Appetite,chirp-auk,2026-05-24,202.5,2,0,False,09570e49-dcaf-4903-904b-902fd08911fb,https://cdn1.suno.ai/09570e49-dcaf-4903-904b-902fd08911fb.mp3
+66,Wire Appetite,chirp-auk,2026-05-24,219.5,1,0,False,656a8ce9-8fdd-4472-a563-14a5c3b1cd70,https://cdn1.suno.ai/656a8ce9-8fdd-4472-a563-14a5c3b1cd70.mp3
+67,Filtre Moitié,chirp-auk,2026-05-24,196.4,2,0,False,d51fdcf5-6629-4353-abb0-ba35ef313bfd,https://cdn1.suno.ai/d51fdcf5-6629-4353-abb0-ba35ef313bfd.mp3
+68,Filtre Moitié,chirp-auk,2026-05-24,188.2,2,0,False,91d26f3e-7ba6-4e6e-82be-bdb69889aa9c,https://cdn1.suno.ai/91d26f3e-7ba6-4e6e-82be-bdb69889aa9c.mp3
+69,Glass Loop,chirp-auk,2026-05-24,216.4,2,0,False,93094f3a-e5e7-4381-ad06-b4a085e1be30,https://cdn1.suno.ai/93094f3a-e5e7-4381-ad06-b4a085e1be30.mp3
+70,Glass Loop,chirp-auk,2026-05-24,261.5,1,0,False,5f31dc7c-9863-4b3d-8ff3-b6c8ba568635,https://cdn1.suno.ai/5f31dc7c-9863-4b3d-8ff3-b6c8ba568635.mp3
+71,Mirror Elevator,chirp-auk,2026-05-21,160.7,0,0,False,3ce67280-36c7-4adf-84c5-ee9c45ee8bbb,https://cdn1.suno.ai/3ce67280-36c7-4adf-84c5-ee9c45ee8bbb.mp3
+72,Mirror Elevator,chirp-auk,2026-05-21,163.6,0,0,False,690a065b-b8df-414b-b923-6ca02b7247d0,https://cdn1.suno.ai/690a065b-b8df-414b-b923-6ca02b7247d0.mp3
+73,Tuesday Three LED,chirp-auk,2026-05-21,202.1,1,0,False,6bd0c625-0e7d-486a-8be6-72532721b617,https://cdn1.suno.ai/6bd0c625-0e7d-486a-8be6-72532721b617.mp3
+74,Tuesday Three LED,chirp-auk,2026-05-21,163.6,2,0,False,5cd61cc9-7aca-476f-b94f-832d8ba678f5,https://cdn1.suno.ai/5cd61cc9-7aca-476f-b94f-832d8ba678f5.mp3
+75,Multi Custome,chirp-auk,2026-05-21,165.9,10,1,True,f059db18-8eb8-45e1-ae84-a1e6f64e64cb,https://cdn1.suno.ai/f059db18-8eb8-45e1-ae84-a1e6f64e64cb.mp3
+76,Silk,chirp-auk,2026-05-21,168.1,7,2,True,a5d94ae8-95fe-4938-8a89-b817d4562df5,https://cdn1.suno.ai/a5d94ae8-95fe-4938-8a89-b817d4562df5.mp3
+77,Mango Curfew,chirp-auk,2026-05-19,190.2,5,2,True,9a45bbe3-f269-4256-801a-8be652060b0b,https://cdn1.suno.ai/9a45bbe3-f269-4256-801a-8be652060b0b.mp3
+78,Streetlight,chirp-auk,2026-05-19,200.9,3,1,True,01a51d9b-ef9e-49fd-9fe6-d177f50d8d70,https://cdn1.suno.ai/01a51d9b-ef9e-49fd-9fe6-d177f50d8d70.mp3
+79,Joyride,chirp-auk,2026-05-19,179.2,4,1,True,a27a5115-2bf1-410c-8500-d309a4727927,https://cdn1.suno.ai/a27a5115-2bf1-410c-8500-d309a4727927.mp3
+80,That's a stretch,chirp-auk,2026-05-19,199.6,3,1,True,93ac396c-8baf-4a17-8cb3-6a47b8cf01db,https://cdn1.suno.ai/93ac396c-8baf-4a17-8cb3-6a47b8cf01db.mp3
+81,"Honey, Come",chirp-auk,2026-05-19,202.8,5,1,True,ae5cc577-d895-4422-9382-f8893bb70e28,https://cdn1.suno.ai/ae5cc577-d895-4422-9382-f8893bb70e28.mp3
+82,Honeycomb,chirp-auk,2026-05-19,218.6,5,1,True,517276ea-e0bc-45f1-8254-d79b51112687,https://cdn1.suno.ai/517276ea-e0bc-45f1-8254-d79b51112687.mp3
+83,Long Drive,chirp-auk,2026-05-15,151.8,9,1,True,02bd31d1-97bf-46dc-82fa-2a7f86365996,https://cdn1.suno.ai/02bd31d1-97bf-46dc-82fa-2a7f86365996.mp3
+84,Dashboard,chirp-auk,2026-05-15,185.6,3,1,True,f9f7ba54-b4c6-4a6d-bdae-5fe8bbaddaeb,https://cdn1.suno.ai/f9f7ba54-b4c6-4a6d-bdae-5fe8bbaddaeb.mp3
+85,City tips,chirp-auk,2026-05-15,162.0,3,1,True,b17ffa59-eb92-43e8-8236-88b48c2d2517,https://cdn1.suno.ai/b17ffa59-eb92-43e8-8236-88b48c2d2517.mp3
+86,Liquid Hour,chirp-auk,2026-05-15,204.0,2,1,True,a14f9864-61d0-4b31-abcf-7255e660a7ce,https://cdn1.suno.ai/a14f9864-61d0-4b31-abcf-7255e660a7ce.mp3
+87,Smoke Curl,chirp-auk,2026-05-15,199.3,6,1,True,634375c2-87b8-4a4a-b90f-bce31e1d68d2,https://cdn1.suno.ai/634375c2-87b8-4a4a-b90f-bce31e1d68d2.mp3
+88,Silk Doorknob,chirp-auk,2026-05-15,201.7,4,1,True,c62289d8-8249-4024-81c5-a07b9ee7aec7,https://cdn1.suno.ai/c62289d8-8249-4024-81c5-a07b9ee7aec7.mp3
+89,Final Frame,chirp-auk,2026-05-15,190.0,5,1,True,29966d5e-5bfe-4c31-81da-1e2862126f70,https://cdn1.suno.ai/29966d5e-5bfe-4c31-81da-1e2862126f70.mp3
+90,Rehearsal,chirp-auk,2026-05-15,194.0,7,1,True,492cf63e-a967-494b-9949-f599dbd76e5d,https://cdn1.suno.ai/492cf63e-a967-494b-9949-f599dbd76e5d.mp3
+91,Bills,chirp-auk,2026-05-13,179.0,9,0,True,357b318e-fc49-4ac2-946f-f6dff31aeeb0,https://cdn1.suno.ai/357b318e-fc49-4ac2-946f-f6dff31aeeb0.mp3
+92,Ledger Ratio,chirp-auk,2026-05-13,169.4,7,1,True,b0d187be-5f72-48fe-85fd-ecf9e768773c,https://cdn1.suno.ai/b0d187be-5f72-48fe-85fd-ecf9e768773c.mp3
+93,Freefall,chirp-auk,2026-05-13,187.2,14,2,True,3a37cd75-0687-4276-884e-ccbb4dd33716,https://cdn1.suno.ai/3a37cd75-0687-4276-884e-ccbb4dd33716.mp3
+94,46 Floor,chirp-auk,2026-05-13,231.3,16,1,True,bc61890a-3109-40d8-8789-6b736512a33d,https://cdn1.suno.ai/bc61890a-3109-40d8-8789-6b736512a33d.mp3
+95,Velvet Trap,chirp-auk,2026-05-12,193.0,5,0,True,625c5bb7-a097-442a-b70c-a90555dc353c,https://cdn1.suno.ai/625c5bb7-a097-442a-b70c-a90555dc353c.mp3
+96,Crowned,chirp-auk,2026-05-12,168.6,2,0,True,7a0fa050-dad6-4a91-a740-a93feaa66bec,https://cdn1.suno.ai/7a0fa050-dad6-4a91-a740-a93feaa66bec.mp3
+97,Chrome-Bleed,chirp-auk,2026-05-12,198.5,1,0,True,5e5e819e-a01e-4e2a-8abb-27d9c29d60f3,https://cdn1.suno.ai/5e5e819e-a01e-4e2a-8abb-27d9c29d60f3.mp3
+98,sync'd,chirp-auk,2026-05-12,207.4,2,0,True,1253eb21-7e66-4ae6-97fb-63bf3419537c,https://cdn1.suno.ai/1253eb21-7e66-4ae6-97fb-63bf3419537c.mp3
+99,Neon Shogun Blade,chirp-auk,2026-05-12,185.0,3,0,True,b19ce99f-ce6e-4726-b63f-99dc2b92c3a6,https://cdn1.suno.ai/b19ce99f-ce6e-4726-b63f-99dc2b92c3a6.mp3
+100,Neon Shogun,chirp-auk,2026-05-12,185.4,3,0,True,53cb8a4f-4b0c-4563-b87d-ff8c221df68a,https://cdn1.suno.ai/53cb8a4f-4b0c-4563-b87d-ff8c221df68a.mp3
+101,Iron Aria,chirp-auk,2026-05-07,218.3,8,0,True,bd48fc68-4ea7-4a6f-9112-1e53577682ef,https://cdn1.suno.ai/bd48fc68-4ea7-4a6f-9112-1e53577682ef.mp3
+102,Diamond Strike Door,chirp-auk,2026-05-07,187.6,3,0,True,3ac6ea67-0197-413f-8930-f11b2f8c0300,https://cdn1.suno.ai/3ac6ea67-0197-413f-8930-f11b2f8c0300.mp3
+103,Plane,chirp-auk,2026-05-05,192.6,18,1,True,8b19765a-b597-4ace-8f6d-7259445945ed,https://cdn1.suno.ai/8b19765a-b597-4ace-8f6d-7259445945ed.mp3
+104,Kerosene Disco,chirp-auk,2026-05-05,179.0,12,0,True,a8b31475-e247-4601-90c9-ca80b6281359,https://cdn1.suno.ai/a8b31475-e247-4601-90c9-ca80b6281359.mp3
+105,Feed Me Buffer,chirp-auk,2026-05-05,174.8,5,0,True,7778bd22-b3cb-4010-8f48-fbaf496f313d,https://cdn1.suno.ai/7778bd22-b3cb-4010-8f48-fbaf496f313d.mp3
+106,Feed,chirp-auk,2026-05-05,155.0,4,0,True,18e285cb-fe99-440f-b553-bc0b1ffe05bf,https://cdn1.suno.ai/18e285cb-fe99-440f-b553-bc0b1ffe05bf.mp3
+107,Speed,chirp-auk,2026-05-05,157.8,5,0,True,9e3a142d-fd67-44ae-b139-94a8e7bfe9ac,https://cdn1.suno.ai/9e3a142d-fd67-44ae-b139-94a8e7bfe9ac.mp3
+108,Dopamine Highway,chirp-auk,2026-05-05,167.6,10,0,True,7c774fea-ee07-4401-b2d0-ff850a232db2,https://cdn1.suno.ai/7c774fea-ee07-4401-b2d0-ff850a232db2.mp3
+109,Two Mes,chirp-auk,2026-05-04,234.2,8,0,True,cf416df5-63d8-4b22-9e29-9978afa868d3,https://cdn1.suno.ai/cf416df5-63d8-4b22-9e29-9978afa868d3.mp3
+110,There's 2 of us,chirp-auk,2026-05-04,191.1,9,0,True,c4f9d04f-dbe8-48d4-87cc-440a3c00f716,https://cdn1.suno.ai/c4f9d04f-dbe8-48d4-87cc-440a3c00f716.mp3
+111,Teeth in Velvet,chirp-auk,2026-05-04,147.8,4,0,True,e33db391-8693-4cd1-8198-902229d1085f,https://cdn1.suno.ai/e33db391-8693-4cd1-8198-902229d1085f.mp3
+112,Little Trap,chirp-auk,2026-05-04,159.3,6,0,True,cb3a2b8f-2c2e-48e9-9678-1cd36a40e52c,https://cdn1.suno.ai/cb3a2b8f-2c2e-48e9-9678-1cd36a40e52c.mp3
+113,Sweet,chirp-auk,2026-05-04,165.0,14,1,True,c7e2032c-3fc2-4ef1-98a8-27af83010817,https://cdn1.suno.ai/c7e2032c-3fc2-4ef1-98a8-27af83010817.mp3
+114,The Doll Speaks,chirp-auk,2026-05-04,205.0,5,0,True,11b3cf6c-c3b7-4f3e-8ddd-2acddf054482,https://cdn1.suno.ai/11b3cf6c-c3b7-4f3e-8ddd-2acddf054482.mp3
+115,Kpop desert,chirp-auk,2026-05-03,220.2,16,0,True,5a965085-dec3-4334-97e2-7b3a8f62d2e3,https://cdn1.suno.ai/5a965085-dec3-4334-97e2-7b3a8f62d2e3.mp3
+116,Mirage Idol,chirp-auk,2026-05-03,210.6,14,0,True,51eda4c8-8cc8-4207-9f8a-693b4960158d,https://cdn1.suno.ai/51eda4c8-8cc8-4207-9f8a-693b4960158d.mp3
+117,Throne,chirp-auk,2026-04-30,159.9,4,0,True,a9690a2d-3699-482d-9313-ba5317518b92,https://cdn1.suno.ai/a9690a2d-3699-482d-9313-ba5317518b92.mp3
+118,Empress,chirp-auk,2026-04-30,194.4,4,1,True,7f16a678-8f47-40ae-ad1e-64a89e15562d,https://cdn1.suno.ai/7f16a678-8f47-40ae-ad1e-64a89e15562d.mp3
+119,Soil,chirp-auk,2026-04-30,202.0,3,0,True,24302aca-c30d-4cfd-99ba-285d1b863a96,https://cdn1.suno.ai/24302aca-c30d-4cfd-99ba-285d1b863a96.mp3
+120,Chrome Bloom,chirp-auk,2026-04-30,208.4,3,0,True,7c404076-cdb9-432d-9c42-6f450a5e51ed,https://cdn1.suno.ai/7c404076-cdb9-432d-9c42-6f450a5e51ed.mp3
+121,Voltage,chirp-auk,2026-04-30,144.0,2,0,True,276de9c2-546e-418f-9fab-99043f308970,https://cdn1.suno.ai/276de9c2-546e-418f-9fab-99043f308970.mp3
+122,Current,chirp-auk,2026-04-30,124.4,3,0,True,e01f3b4f-7c61-44f8-af5f-5291177b08d8,https://cdn1.suno.ai/e01f3b4f-7c61-44f8-af5f-5291177b08d8.mp3
+123,Signal Girl,chirp-auk,2026-04-30,145.0,6,0,True,aa96cbbe-7bb4-44ba-ac26-010831a3cffc,https://cdn1.suno.ai/aa96cbbe-7bb4-44ba-ac26-010831a3cffc.mp3
+124,Hologram,chirp-auk,2026-04-30,105.6,2,0,True,a8940757-4092-49c2-8543-0fe0e7d4e3df,https://cdn1.suno.ai/a8940757-4092-49c2-8543-0fe0e7d4e3df.mp3
+125,Plastic,chirp-auk,2026-04-30,100.0,8,0,True,febd40e5-8a93-4053-afef-10079c17593b,https://cdn1.suno.ai/febd40e5-8a93-4053-afef-10079c17593b.mp3
+126,Catch me if you can,chirp-auk,2026-04-30,95.0,6,0,True,b26e3c02-dce8-4fe6-8c9c-aedc644e946a,https://cdn1.suno.ai/b26e3c02-dce8-4fe6-8c9c-aedc644e946a.mp3
+127,Hot Static,chirp-auk,2026-04-27,180.1,2,0,False,f5797cda-345a-4f2d-81bc-c020beeb0393,https://cdn1.suno.ai/f5797cda-345a-4f2d-81bc-c020beeb0393.mp3
+128,Hot Static,chirp-auk,2026-04-27,204.0,1,0,False,1520615b-1283-4892-aea8-c1c881a6c0af,https://cdn1.suno.ai/1520615b-1283-4892-aea8-c1c881a6c0af.mp3
+129,Dust Goldundertone,chirp-auk,2026-04-27,199.4,3,0,False,b349244d-5dc5-4f87-9f63-56c7881af492,https://cdn1.suno.ai/b349244d-5dc5-4f87-9f63-56c7881af492.mp3
+130,Dust Goldundertone,chirp-auk,2026-04-27,220.9,2,0,False,60988846-5b58-4994-b0da-d96c02daf25b,https://cdn1.suno.ai/60988846-5b58-4994-b0da-d96c02daf25b.mp3
+131,Closer,chirp-auk,2026-04-27,240.2,29,0,True,b7c8cce9-ff8f-4a5a-b5bc-da679a79ecf4,https://cdn1.suno.ai/b7c8cce9-ff8f-4a5a-b5bc-da679a79ecf4.mp3
+132,Mirage,chirp-auk,2026-04-27,244.7,14,0,True,83feb27d-91b9-4930-8343-8640fcd405e3,https://cdn1.suno.ai/83feb27d-91b9-4930-8343-8640fcd405e3.mp3
+133,Neon Bleeding,chirp-auk,2026-04-27,205.0,4,0,False,8d053755-9764-4551-8517-bcecb5d2cadf,https://cdn1.suno.ai/8d053755-9764-4551-8517-bcecb5d2cadf.mp3
+134,Neon Bleeding,chirp-auk,2026-04-27,225.2,2,0,False,75fdcd71-06d7-485f-8c6b-784449e739b7,https://cdn1.suno.ai/75fdcd71-06d7-485f-8c6b-784449e739b7.mp3
+135,Trophy-Candle Drip,chirp-auk,2026-04-27,248.8,2,0,False,2b741939-91b0-42ce-b667-180072116a9e,https://cdn1.suno.ai/2b741939-91b0-42ce-b667-180072116a9e.mp3
+136,Trophy-Candle Drip,chirp-auk,2026-04-27,279.2,1,0,False,07fe0707-4916-414f-bc38-ecf7152f30d1,https://cdn1.suno.ai/07fe0707-4916-414f-bc38-ecf7152f30d1.mp3
+137,Clockwise Carousel,chirp-auk,2026-04-27,137.0,2,0,False,574b2ff7-67bf-4b09-b0df-2c4730f3cc2a,https://cdn1.suno.ai/574b2ff7-67bf-4b09-b0df-2c4730f3cc2a.mp3
+138,Clockwise Carousel,chirp-auk,2026-04-27,157.8,1,0,False,f7c81cb5-ce8a-40c8-9fab-3a217b46f214,https://cdn1.suno.ai/f7c81cb5-ce8a-40c8-9fab-3a217b46f214.mp3
+139,Static Livin’ Room,chirp-auk,2026-04-27,165.0,2,0,False,50c7cb6d-903a-4b1b-befd-d01ba11706ae,https://cdn1.suno.ai/50c7cb6d-903a-4b1b-befd-d01ba11706ae.mp3
+140,Static Livin’ Room,chirp-auk,2026-04-27,169.1,1,0,False,b0faf516-5b24-4420-b37f-0567b69d2182,https://cdn1.suno.ai/b0faf516-5b24-4420-b37f-0567b69d2182.mp3
+141,Alphabetic Tragedies,chirp-auk,2026-04-27,259.9,2,0,False,fd1ce6e0-c600-446b-91f1-3dea6cf8f36d,https://cdn1.suno.ai/fd1ce6e0-c600-446b-91f1-3dea6cf8f36d.mp3
+142,Alphabetic Tragedies,chirp-auk,2026-04-27,217.0,1,0,False,7c54afd9-9f7b-41e7-baf4-e304349f2e7d,https://cdn1.suno.ai/7c54afd9-9f7b-41e7-baf4-e304349f2e7d.mp3
+143,Broken Little Dam,chirp-auk,2026-04-27,243.5,6,1,True,9149b1b3-ec2b-4e3b-9a8e-db0c89f74ed1,https://cdn1.suno.ai/9149b1b3-ec2b-4e3b-9a8e-db0c89f74ed1.mp3
+144,Watch me,chirp-auk,2026-04-27,238.5,5,0,True,46c94c7f-31ea-4b2b-bef5-33d931b0144f,https://cdn1.suno.ai/46c94c7f-31ea-4b2b-bef5-33d931b0144f.mp3
+145,Substract,chirp-auk,2026-04-24,204.9,4,0,True,7c5e48a3-6fcb-4797-87f2-49aab0f4d989,https://cdn1.suno.ai/7c5e48a3-6fcb-4797-87f2-49aab0f4d989.mp3
+146,Dime-Coordinate,chirp-auk,2026-04-24,144.8,5,0,True,53b0f4eb-efc5-4b84-b792-1237ab977c4b,https://cdn1.suno.ai/53b0f4eb-efc5-4b84-b792-1237ab977c4b.mp3
+147,Say my name,chirp-auk,2026-04-24,164.9,6,0,True,fb15d67a-066e-4ada-a047-eadea6cf1cb7,https://cdn1.suno.ai/fb15d67a-066e-4ada-a047-eadea6cf1cb7.mp3
+148,I'm,chirp-auk,2026-04-24,141.1,5,0,True,047ad1cc-5b4c-46c1-b235-c6201b24506a,https://cdn1.suno.ai/047ad1cc-5b4c-46c1-b235-c6201b24506a.mp3
+149,Neon Goes Black,chirp-auk,2026-04-24,200.0,8,1,True,7c11b918-5b2e-465a-9a63-ecb0a39a34fe,https://cdn1.suno.ai/7c11b918-5b2e-465a-9a63-ecb0a39a34fe.mp3
+150,Red Light Mileage,chirp-auk,2026-04-24,161.5,5,0,True,10b9afba-39fb-4669-a6fa-d5af20780544,https://cdn1.suno.ai/10b9afba-39fb-4669-a6fa-d5af20780544.mp3
+151,Counter,chirp-auk,2026-04-24,133.2,5,0,True,efacd32e-a664-4b57-9e30-672ca6cb4993,https://cdn1.suno.ai/efacd32e-a664-4b57-9e30-672ca6cb4993.mp3
+152,"Nine, Ten",chirp-auk,2026-04-24,128.1,4,0,True,a2b2df5e-1500-4f89-bf6a-b6917f0f0b90,https://cdn1.suno.ai/a2b2df5e-1500-4f89-bf6a-b6917f0f0b90.mp3
+153,Coin-Plate Spin,chirp-auk,2026-04-24,184.7,0,0,False,97cbfe7a-be03-4a0e-80c2-61be6b57acac,https://cdn1.suno.ai/97cbfe7a-be03-4a0e-80c2-61be6b57acac.mp3
+154,Coin-Plate Spin,chirp-auk,2026-04-24,264.9,1,0,False,cd7ca905-3624-49be-9125-0e5383790745,https://cdn1.suno.ai/cd7ca905-3624-49be-9125-0e5383790745.mp3
+155,Love Song Cute,chirp-auk,2026-04-24,149.8,0,0,False,97da01c9-80da-496f-9e43-d1557eee710c,https://cdn1.suno.ai/97da01c9-80da-496f-9e43-d1557eee710c.mp3
+156,Love Song Cute,chirp-auk,2026-04-24,164.8,0,0,False,ed55efff-9324-440b-b943-8ab1cc3bda19,https://cdn1.suno.ai/ed55efff-9324-440b-b943-8ab1cc3bda19.mp3
+157,Midnight Again,chirp-auk,2026-04-24,204.9,0,0,False,279d9dda-1c53-4e49-b427-cf2dfb8195b9,https://cdn1.suno.ai/279d9dda-1c53-4e49-b427-cf2dfb8195b9.mp3
+158,Midnight Again,chirp-auk,2026-04-24,140.8,1,0,False,0d409698-972f-477f-90c3-a23fb7814635,https://cdn1.suno.ai/0d409698-972f-477f-90c3-a23fb7814635.mp3
+159,Smile for the Camera,chirp-auk,2026-04-24,125.1,6,0,True,938e5429-1d6d-45ae-81e3-38be21c5a119,https://cdn1.suno.ai/938e5429-1d6d-45ae-81e3-38be21c5a119.mp3
+160,Boom,chirp-auk,2026-04-24,130.0,5,0,True,9a13f9f9-0aed-4f92-bb04-7e89aaf20e94,https://cdn1.suno.ai/9a13f9f9-0aed-4f92-bb04-7e89aaf20e94.mp3
+161,Coffee-grounds Week,chirp-auk,2026-04-23,250.9,3,0,True,6a098a92-26dc-4b06-9588-d4e7d42b3789,https://cdn1.suno.ai/6a098a92-26dc-4b06-9588-d4e7d42b3789.mp3
+162,Coffee-grounds Week,chirp-auk,2026-04-23,210.0,3,0,True,241eca9d-ac43-4502-a826-069a15e1c68d,https://cdn1.suno.ai/241eca9d-ac43-4502-a826-069a15e1c68d.mp3
+163,Blue Glass Amulet,chirp-auk,2026-04-23,237.8,9,1,True,377cbfcf-c7ca-4236-a49f-72e7a132b508,https://cdn1.suno.ai/377cbfcf-c7ca-4236-a49f-72e7a132b508.mp3
+164,Blue Glass Amulet,chirp-auk,2026-04-23,215.0,2,0,True,a12fa69e-29bf-467d-bcb9-06c6722e57a9,https://cdn1.suno.ai/a12fa69e-29bf-467d-bcb9-06c6722e57a9.mp3
+165,Purple Hour,chirp-auk,2026-04-22,219.7,2,0,True,975e24ec-d238-401e-aab2-2ff7d8a557a6,https://cdn1.suno.ai/975e24ec-d238-401e-aab2-2ff7d8a557a6.mp3
+166,Purple Hour,chirp-auk,2026-04-22,239.2,3,0,True,2e800c1a-8016-4427-be0f-1bd0163841af,https://cdn1.suno.ai/2e800c1a-8016-4427-be0f-1bd0163841af.mp3
+167,Kitchen Light,chirp-auk,2026-04-22,223.5,45,0,True,52cde8ba-946a-4b8c-bcad-ffabd920df93,https://cdn1.suno.ai/52cde8ba-946a-4b8c-bcad-ffabd920df93.mp3
+168,Sweet little version of me,chirp-auk,2026-04-22,209.9,32,0,True,f3f7b29c-da71-4ab0-952a-97c49f642a0a,https://cdn1.suno.ai/f3f7b29c-da71-4ab0-952a-97c49f642a0a.mp3
+169,On Loose,chirp-auk,2026-04-22,204.0,3,0,True,bc0f5262-8695-4389-bae6-2b78c7d0a182,https://cdn1.suno.ai/bc0f5262-8695-4389-bae6-2b78c7d0a182.mp3
+170,Tight Trap,chirp-auk,2026-04-22,229.8,4,0,True,26c9c8a4-6aca-446d-ab66-900c31860f46,https://cdn1.suno.ai/26c9c8a4-6aca-446d-ab66-900c31860f46.mp3
+171,Channel,chirp-auk,2026-04-22,220.0,7,0,True,f14122e8-196d-4e93-96bc-e6946f298be8,https://cdn1.suno.ai/f14122e8-196d-4e93-96bc-e6946f298be8.mp3
+172,The Bee,chirp-auk,2026-04-22,230.8,6,1,True,0304a610-52c5-46a2-8283-358eb700da88,https://cdn1.suno.ai/0304a610-52c5-46a2-8283-358eb700da88.mp3
+173,I don't speak Japanese,chirp-auk,2026-04-20,179.0,20,0,True,196dfcca-b9a2-4157-9481-5e23603b840f,https://cdn1.suno.ai/196dfcca-b9a2-4157-9481-5e23603b840f.mp3
+174,Summer in Kyoto,chirp-auk,2026-04-20,170.5,26,0,True,38b8cad7-5634-4ba8-bcf6-0bab52cedcd4,https://cdn1.suno.ai/38b8cad7-5634-4ba8-bcf6-0bab52cedcd4.mp3
+175,No Breaks,chirp-auk,2026-04-17,139.9,6,0,True,47024bbe-a680-41bd-bd35-d37c227020d8,https://cdn1.suno.ai/47024bbe-a680-41bd-bd35-d37c227020d8.mp3
+176,Goooo,chirp-auk,2026-04-17,114.2,6,0,True,e654cf52-0cf1-4a23-be52-5177ac9c149b,https://cdn1.suno.ai/e654cf52-0cf1-4a23-be52-5177ac9c149b.mp3
+177,Deepest Wheel,chirp-auk,2026-04-17,186.5,9,0,True,4b498b6a-2669-47d9-ad01-5e97f70b0bba,https://cdn1.suno.ai/4b498b6a-2669-47d9-ad01-5e97f70b0bba.mp3
+178,Yalla,chirp-auk,2026-04-17,205.9,12,0,True,4ec45eda-6408-40fb-a196-565001dec4d1,https://cdn1.suno.ai/4ec45eda-6408-40fb-a196-565001dec4d1.mp3
+179,'Oud melodies,chirp-auk,2026-04-17,262.8,20,1,True,18f7ef37-f5ec-40c8-8ae8-06a8b30614b1,https://cdn1.suno.ai/18f7ef37-f5ec-40c8-8ae8-06a8b30614b1.mp3
+180,Tea,chirp-auk,2026-04-17,273.0,8,0,False,7b7a3dab-d1e5-4514-97a8-8f7b895e11ad,https://cdn1.suno.ai/7b7a3dab-d1e5-4514-97a8-8f7b895e11ad.mp3
+181,Ruins,chirp-auk,2026-04-17,185.9,9,0,True,46ed6f20-0492-4f89-be39-a669c0a02b0f,https://cdn1.suno.ai/46ed6f20-0492-4f89-be39-a669c0a02b0f.mp3
+182,Medina,chirp-auk,2026-04-17,196.5,12,1,True,61ac6990-051e-4ca0-854a-403cbb96a9ea,https://cdn1.suno.ai/61ac6990-051e-4ca0-854a-403cbb96a9ea.mp3
+183,I don't run,chirp-auk,2026-04-17,158.9,9,0,True,a263b0a7-1deb-4059-b245-c6cb4636a454,https://cdn1.suno.ai/a263b0a7-1deb-4059-b245-c6cb4636a454.mp3
+184,Black,chirp-auk,2026-04-17,136.4,4,0,True,6acc308e-68ea-4148-b1f3-7175e89f4a37,https://cdn1.suno.ai/6acc308e-68ea-4148-b1f3-7175e89f4a37.mp3
+185,Red Eye,chirp-auk,2026-04-17,202.1,3,0,True,b2fcef77-d86a-40b1-bd83-f43869602e5f,https://cdn1.suno.ai/b2fcef77-d86a-40b1-bd83-f43869602e5f.mp3
+186,Don't need,chirp-auk,2026-04-17,175.0,3,0,True,9399f6f4-a49f-436d-b15e-0d6d8df2c47b,https://cdn1.suno.ai/9399f6f4-a49f-436d-b15e-0d6d8df2c47b.mp3
+187,Fluorescent lights,chirp-auk,2026-04-15,205.1,3,0,True,a988f10e-0bdb-4254-9410-27fbc23546bb,https://cdn1.suno.ai/a988f10e-0bdb-4254-9410-27fbc23546bb.mp3
+188,Disco Funeral,chirp-auk,2026-04-15,184.2,3,0,True,f4b4a0bf-d042-4a32-b961-d3bc7a4c8feb,https://cdn1.suno.ai/f4b4a0bf-d042-4a32-b961-d3bc7a4c8feb.mp3
+189,Room,chirp-auk,2026-04-14,135.0,5,0,True,d0d64d6b-6e53-41d4-992b-487378cea3f3,https://cdn1.suno.ai/d0d64d6b-6e53-41d4-992b-487378cea3f3.mp3
+190,Already Know,chirp-auk,2026-04-14,165.4,5,0,True,36ddaddf-78f0-4479-ae29-0d55c3356104,https://cdn1.suno.ai/36ddaddf-78f0-4479-ae29-0d55c3356104.mp3
+191,Unsigned,chirp-auk,2026-04-14,190.8,6,0,True,7ab00021-a2a9-4521-bfe1-db91013a7368,https://cdn1.suno.ai/7ab00021-a2a9-4521-bfe1-db91013a7368.mp3
+192,Revision Nine,chirp-auk,2026-04-14,182.7,5,0,True,a6eb1e5e-f64b-4ccd-9f95-5e4afce5d4ae,https://cdn1.suno.ai/a6eb1e5e-f64b-4ccd-9f95-5e4afce5d4ae.mp3
+193,60k,chirp-auk,2026-04-14,97.9,8,0,True,1b13b71e-1fd7-4edf-aebb-9995e5e64651,https://cdn1.suno.ai/1b13b71e-1fd7-4edf-aebb-9995e5e64651.mp3
+194,Scoreboard,chirp-auk,2026-04-14,119.9,5,0,True,e6406c2e-11f5-4a30-b9f1-ddc65c0bfb55,https://cdn1.suno.ai/e6406c2e-11f5-4a30-b9f1-ddc65c0bfb55.mp3
+195,Deja Vu,chirp-auk,2026-04-14,208.8,9,2,True,e44f7dc7-c78c-4fd5-b939-3b5e173a26c2,https://cdn1.suno.ai/e44f7dc7-c78c-4fd5-b939-3b5e173a26c2.mp3
+196,Texture Seam,chirp-auk,2026-04-14,176.5,6,0,True,e24cd308-791d-4c34-85a3-ece7a25a1c31,https://cdn1.suno.ai/e24cd308-791d-4c34-85a3-ece7a25a1c31.mp3
+197,Burning,chirp-auk,2026-04-14,148.3,4,0,True,a34829c7-46a4-4615-9ae4-b93e0b7826fd,https://cdn1.suno.ai/a34829c7-46a4-4615-9ae4-b93e0b7826fd.mp3
+198,Acid Teeth,chirp-auk,2026-04-14,175.0,6,0,True,3c790231-5126-4027-939a-c46433f6e283,https://cdn1.suno.ai/3c790231-5126-4027-939a-c46433f6e283.mp3
+199,Grooving,chirp-auk,2026-04-14,175.0,3,0,True,4e711bfd-caac-4642-9c3c-c677f07f6352,https://cdn1.suno.ai/4e711bfd-caac-4642-9c3c-c677f07f6352.mp3
+200,Purple Melting,chirp-auk,2026-04-14,235.4,2,0,True,9d5b9b3a-a421-4b9b-808e-7e4fc5051cbd,https://cdn1.suno.ai/9d5b9b3a-a421-4b9b-808e-7e4fc5051cbd.mp3
+201,Still Moving,chirp-auk,2026-04-14,105.0,4,0,True,a74deb51-c525-49af-a4e8-d49cad9ccae0,https://cdn1.suno.ai/a74deb51-c525-49af-a4e8-d49cad9ccae0.mp3
+202,Wreckage,chirp-auk,2026-04-14,92.0,4,0,True,24f2abe4-0821-43f9-a2b9-47f0d0a822a6,https://cdn1.suno.ai/24f2abe4-0821-43f9-a2b9-47f0d0a822a6.mp3
+203,again,chirp-auk,2026-04-14,159.1,9,0,True,9cf298fb-8c14-4998-94c2-93e49a374e31,https://cdn1.suno.ai/9cf298fb-8c14-4998-94c2-93e49a374e31.mp3
+204,lessons,chirp-auk,2026-04-14,181.2,16,1,True,ffdd68b4-8048-4419-bdd9-4a1128aca785,https://cdn1.suno.ai/ffdd68b4-8048-4419-bdd9-4a1128aca785.mp3
+205,Sharpenin,chirp-auk,2026-04-14,175.0,4,0,True,b5817a23-0686-461a-9fcb-a78e199b44c9,https://cdn1.suno.ai/b5817a23-0686-461a-9fcb-a78e199b44c9.mp3
+206,scar,chirp-auk,2026-04-14,181.1,2,0,True,015712d6-4b48-49cc-b93c-edbe501fd8a5,https://cdn1.suno.ai/015712d6-4b48-49cc-b93c-edbe501fd8a5.mp3
+207,save me,chirp-auk,2026-04-14,170.0,10,0,True,6ca778ef-c9d8-43f3-a5ae-08589d7b91dd,https://cdn1.suno.ai/6ca778ef-c9d8-43f3-a5ae-08589d7b91dd.mp3
+208,Villain Now,chirp-auk,2026-04-14,188.4,18,0,True,0101b3dd-3da0-4359-aa78-f63e03dc4c02,https://cdn1.suno.ai/0101b3dd-3da0-4359-aa78-f63e03dc4c02.mp3
+209,MVH,chirp-auk,2026-04-14,239.8,5,0,True,3d13498a-5468-4404-8ed4-cf5b4523e308,https://cdn1.suno.ai/3d13498a-5468-4404-8ed4-cf5b4523e308.mp3
+210,Oh F*nk,chirp-auk,2026-04-09,180.0,4,0,True,27a69e3d-2f9f-477e-a0c1-0bccc2433d5e,https://cdn1.suno.ai/27a69e3d-2f9f-477e-a0c1-0bccc2433d5e.mp3
+211,Slow the f* down,chirp-auk,2026-04-09,164.9,2,0,True,a33ae731-04ef-46e3-9ae5-ec7104bb9b39,https://cdn1.suno.ai/a33ae731-04ef-46e3-9ae5-ec7104bb9b39.mp3
+212,Loading,chirp-auk,2026-04-08,252.2,3,0,True,32635f16-25c2-4940-9731-1d8545ec2cd8,https://cdn1.suno.ai/32635f16-25c2-4940-9731-1d8545ec2cd8.mp3
+213,God Complex,chirp-auk,2026-04-08,209.6,4,0,True,de87e3ee-a6c0-4fec-8777-5d779f194ea5,https://cdn1.suno.ai/de87e3ee-a6c0-4fec-8777-5d779f194ea5.mp3
+214,"Idk, another episode maybe",chirp-auk,2026-04-08,225.8,3,0,True,497bc501-8862-437d-a140-e8ef7cb0865b,https://cdn1.suno.ai/497bc501-8862-437d-a140-e8ef7cb0865b.mp3
+215,Silence Strategy,chirp-auk,2026-04-08,266.9,2,0,True,7ca5405e-7cd8-4c1c-aa68-7c00e2d2291e,https://cdn1.suno.ai/7ca5405e-7cd8-4c1c-aa68-7c00e2d2291e.mp3
+216,Poems,chirp-auk,2026-04-08,252.4,2,0,True,aa7584ed-c5be-46f2-a019-ac939ee75631,https://cdn1.suno.ai/aa7584ed-c5be-46f2-a019-ac939ee75631.mp3
+217,Autopsy,chirp-auk,2026-04-08,250.0,2,0,True,40020925-a8ca-41c4-b96a-bb6a44114a2f,https://cdn1.suno.ai/40020925-a8ca-41c4-b96a-bb6a44114a2f.mp3
+218,Letter,chirp-auk,2026-04-08,215.9,3,0,True,d337f28a-b115-4fa1-b162-013e72f3b972,https://cdn1.suno.ai/d337f28a-b115-4fa1-b162-013e72f3b972.mp3
+219,Fold,chirp-auk,2026-04-08,254.1,3,0,True,5f7c1176-0f63-4d46-9a86-657916c081bf,https://cdn1.suno.ai/5f7c1176-0f63-4d46-9a86-657916c081bf.mp3
+220,Swallow,chirp-auk,2026-04-08,328.9,4,0,True,c966c8ce-1c6d-4f57-be0d-8c8811ad2a41,https://cdn1.suno.ai/c966c8ce-1c6d-4f57-be0d-8c8811ad2a41.mp3
+221,Venom Tastes Sweet,chirp-auk,2026-04-08,314.8,4,0,True,e85bf589-68a3-4108-8fd7-444732892be1,https://cdn1.suno.ai/e85bf589-68a3-4108-8fd7-444732892be1.mp3
+222,There was no moment,chirp-auk,2026-04-07,339.6,4,0,True,63abb9cb-1aeb-49d9-aa4f-bcf58c4b09fd,https://cdn1.suno.ai/63abb9cb-1aeb-49d9-aa4f-bcf58c4b09fd.mp3
+223,Wallpaper Comfort,chirp-auk,2026-04-07,306.7,2,0,True,5d7af2dd-8896-4943-bd8f-d4ab7ad9564d,https://cdn1.suno.ai/5d7af2dd-8896-4943-bd8f-d4ab7ad9564d.mp3
+224,Attendance,chirp-auk,2026-04-07,221.0,3,0,True,3932daab-a910-4c04-9869-d7c880481bcf,https://cdn1.suno.ai/3932daab-a910-4c04-9869-d7c880481bcf.mp3
+225,Soft Villain,chirp-auk,2026-04-07,190.0,7,2,True,5ce0bfd3-8dbd-4ede-bbac-928848105183,https://cdn1.suno.ai/5ce0bfd3-8dbd-4ede-bbac-928848105183.mp3
+226,Lullaby,chirp-auk,2026-04-07,311.6,5,0,True,a6212316-8829-4083-bb53-337bca099c72,https://cdn1.suno.ai/a6212316-8829-4083-bb53-337bca099c72.mp3
+227,Music Box Hurricane,chirp-auk,2026-04-07,374.6,4,0,True,c2cab8d1-8415-4bdc-8557-55f2bc669801,https://cdn1.suno.ai/c2cab8d1-8415-4bdc-8557-55f2bc669801.mp3
+228,Fall,chirp-auk,2026-04-07,264.6,1,0,False,a18bc623-81d7-496c-8224-7bbb1c468e35,https://cdn1.suno.ai/a18bc623-81d7-496c-8224-7bbb1c468e35.mp3
+229,Footnotes Cathedral,chirp-auk,2026-04-07,250.9,1,0,False,a51ec2b0-4656-43c3-a8a0-9182c3e65dab,https://cdn1.suno.ai/a51ec2b0-4656-43c3-a8a0-9182c3e65dab.mp3
+230,Mumblin,chirp-auk,2026-04-05,184.0,3,0,True,07f7ecfb-e2dd-48e3-afa7-173a8069c9cd,https://cdn1.suno.ai/07f7ecfb-e2dd-48e3-afa7-173a8069c9cd.mp3
+231,Vocoder Blades,chirp-auk,2026-04-05,199.7,2,0,False,69fb0bb6-d1b8-49d7-9d50-dd01ca823d77,https://cdn1.suno.ai/69fb0bb6-d1b8-49d7-9d50-dd01ca823d77.mp3
+232,Chrome Baptism,chirp-auk,2026-04-05,168.4,4,0,False,fda1a720-f259-4b6e-a112-fcecf49caf8b,https://cdn1.suno.ai/fda1a720-f259-4b6e-a112-fcecf49caf8b.mp3
+233,Chrome Baptism,chirp-auk,2026-04-05,91.6,1,0,False,2304f6d1-e22d-44c1-9b0a-feb0aa2a5a3b,https://cdn1.suno.ai/2304f6d1-e22d-44c1-9b0a-feb0aa2a5a3b.mp3
+234,Glitch in the system,chirp-auk,2026-04-05,210.0,16,1,True,c1f8874d-8b15-48b2-b4fa-10e444295dbb,https://cdn1.suno.ai/c1f8874d-8b15-48b2-b4fa-10e444295dbb.mp3
+235,Restraining Recursion,chirp-auk,2026-04-05,205.0,5,0,True,283a115d-d370-4877-9787-865e3929758b,https://cdn1.suno.ai/283a115d-d370-4877-9787-865e3929758b.mp3
+236,Fake it,chirp-auk,2026-04-05,174.8,4,0,True,0651f873-6823-4e5a-891a-32fe79182e99,https://cdn1.suno.ai/0651f873-6823-4e5a-891a-32fe79182e99.mp3
+237,npc energy,chirp-auk,2026-04-05,190.8,4,0,True,48549351-ae79-4b12-b2f3-954ad64f401e,https://cdn1.suno.ai/48549351-ae79-4b12-b2f3-954ad64f401e.mp3
+238,david and goliath,chirp-auk,2026-04-05,322.2,8,0,True,7d59ca2f-4687-4547-b10a-0eb0adfcc77b,https://cdn1.suno.ai/7d59ca2f-4687-4547-b10a-0eb0adfcc77b.mp3
+239,david and goliath,chirp-auk,2026-04-05,284.3,3,0,False,83e84ab6-2c46-4be2-b295-dad1ab271501,https://cdn1.suno.ai/83e84ab6-2c46-4be2-b295-dad1ab271501.mp3
+240,Daylight Drag,chirp-auk,2026-04-04,191.4,8,0,True,2a1985d1-7bed-4da4-95ba-c28812064e88,https://cdn1.suno.ai/2a1985d1-7bed-4da4-95ba-c28812064e88.mp3
+241,Energy,chirp-auk,2026-04-04,195.1,5,0,True,c9ad2963-ad3b-4956-bcee-68c93b58424e,https://cdn1.suno.ai/c9ad2963-ad3b-4956-bcee-68c93b58424e.mp3
+242,Color of Almost,chirp-auk,2026-04-03,238.0,3,0,True,88001b5c-ddc8-41b6-baa6-7047bffa1c97,https://cdn1.suno.ai/88001b5c-ddc8-41b6-baa6-7047bffa1c97.mp3
+243,Amber Thumbhover,chirp-auk,2026-04-03,238.3,2,0,True,8475dd88-97cc-45da-8168-349ae5f72b4f,https://cdn1.suno.ai/8475dd88-97cc-45da-8168-349ae5f72b4f.mp3
+244,Amber-Almost Blue,chirp-auk,2026-04-03,279.6,3,0,False,9543a3ca-a367-44b5-b70f-294411694fd9,https://cdn1.suno.ai/9543a3ca-a367-44b5-b70f-294411694fd9.mp3
+245,Amber-Almost Blue,chirp-auk,2026-04-03,245.0,1,0,False,487bda7c-cd22-4688-8cc5-24426206cff1,https://cdn1.suno.ai/487bda7c-cd22-4688-8cc5-24426206cff1.mp3
+246,"Ya Noor, Cracked",chirp-auk,2026-04-03,245.0,5,0,False,1e731d4a-734a-40b4-bba1-f172699eff5c,https://cdn1.suno.ai/1e731d4a-734a-40b4-bba1-f172699eff5c.mp3
+247,Sufi's in the Club,chirp-auk,2026-04-03,260.0,16,0,True,39c2486b-97b4-44d4-bd65-c996b4557004,https://cdn1.suno.ai/39c2486b-97b4-44d4-bd65-c996b4557004.mp3
+248,Sufi stuff but with cover,chirp-auk,2026-04-03,254.7,1,0,False,deeb68fe-d553-404b-9f68-aa2aca0ca4a8,https://cdn1.suno.ai/deeb68fe-d553-404b-9f68-aa2aca0ca4a8.mp3
+249,Sufi stuff but with cover,chirp-auk,2026-04-03,239.9,1,0,False,9e30b931-28cf-4cdf-b3f2-861dff4343ad,https://cdn1.suno.ai/9e30b931-28cf-4cdf-b3f2-861dff4343ad.mp3
+250,دزيتيلي هاني جيتك VS DJ KAMEL,chirp-auk,2026-04-03,256.6,3,0,False,2536ec7f-b488-4bbd-adaf-002b38d91f5e,https://cdn1.suno.ai/2536ec7f-b488-4bbd-adaf-002b38d91f5e.mp3
+251,دزيتيلي هاني جيتك VS DJ KAMEL,chirp-auk,2026-04-03,248.4,6,0,False,4d5e3719-dd3f-453b-86ca-1c328ac75a2f,https://cdn1.suno.ai/4d5e3719-dd3f-453b-86ca-1c328ac75a2f.mp3
+252,دزيتيلي هاني جيتك VS DJ KAMEL,chirp-chirp,2026-04-03,270.1,0,0,False,6489903a-66ae-4719-bb2d-c49c7e2ad4e2,https://cdn1.suno.ai/6489903a-66ae-4719-bb2d-c49c7e2ad4e2.mp3
+253,Terms and Conditions,chirp-auk,2026-04-03,223.6,4,0,True,ff5ca05d-bbac-4eaa-beea-c726c5a6747d,https://cdn1.suno.ai/ff5ca05d-bbac-4eaa-beea-c726c5a6747d.mp3
+254,Planned obsolescence,chirp-auk,2026-04-03,217.8,3,0,True,76ab6959-a549-4266-864f-dc7a6cd0ac8b,https://cdn1.suno.ai/76ab6959-a549-4266-864f-dc7a6cd0ac8b.mp3
+255,Dom Tak Tak,chirp-auk,2026-04-03,250.6,18,0,True,bff0d024-e9d3-427a-b902-e1797f9891ed,https://cdn1.suno.ai/bff0d024-e9d3-427a-b902-e1797f9891ed.mp3
+256,Mezoued,chirp-auk,2026-04-03,189.4,47,0,True,5566c673-fc2c-4b38-84df-957d75dd4970,https://cdn1.suno.ai/5566c673-fc2c-4b38-84df-957d75dd4970.mp3
+257,Mezmer,chirp-auk,2026-04-03,278.8,7,0,True,e0871896-5028-458b-877e-f6bf0dfd75a1,https://cdn1.suno.ai/e0871896-5028-458b-877e-f6bf0dfd75a1.mp3
+258,Desert Chants,chirp-auk,2026-04-03,248.4,5,0,True,40c4c670-26ee-499d-83d5-255fce66fd65,https://cdn1.suno.ai/40c4c670-26ee-499d-83d5-255fce66fd65.mp3
+259,Short circuit ,chirp-auk,2026-04-02,188.0,9,0,True,9e4a7477-b430-4b56-a6bc-0d07da62d4ed,https://cdn1.suno.ai/9e4a7477-b430-4b56-a6bc-0d07da62d4ed.mp3
+260,Power Outage,chirp-auk,2026-04-02,144.9,20,1,True,7ced8b60-6ffa-427c-b509-0fe3fc1c75c5,https://cdn1.suno.ai/7ced8b60-6ffa-427c-b509-0fe3fc1c75c5.mp3
+261,Wiring Frequency,chirp-auk,2026-04-02,231.0,12,0,True,556447c7-ae09-4ffc-928f-43fcc1122e24,https://cdn1.suno.ai/556447c7-ae09-4ffc-928f-43fcc1122e24.mp3
+262,Funky Nerve Endin,chirp-auk,2026-04-02,194.6,12,0,True,a99e8476-04b7-4ec1-bc10-ac8bbab1e5dc,https://cdn1.suno.ai/a99e8476-04b7-4ec1-bc10-ac8bbab1e5dc.mp3
+263,Plastic Paradise,chirp-auk,2026-04-02,218.2,18,0,True,4afd1dc3-0a6c-42ee-9160-2877b140e3fb,https://cdn1.suno.ai/4afd1dc3-0a6c-42ee-9160-2877b140e3fb.mp3
+264,Plastic Paradise,chirp-auk,2026-04-02,193.7,18,0,True,22b4f0e4-6783-48f9-973d-5d8aeef7977a,https://cdn1.suno.ai/22b4f0e4-6783-48f9-973d-5d8aeef7977a.mp3
+265,404,chirp-auk,2026-04-01,165.0,7,0,True,d8f8c376-f711-49bf-87fc-6ee0bb2776dd,https://cdn1.suno.ai/d8f8c376-f711-49bf-87fc-6ee0bb2776dd.mp3
+266,4AM,chirp-auk,2026-04-01,175.6,8,0,True,452fabab-355f-4242-a888-e90359f6e8f9,https://cdn1.suno.ai/452fabab-355f-4242-a888-e90359f6e8f9.mp3
+267,Na na na,chirp-auk,2026-04-01,187.4,18,0,True,6355617c-e42d-49e7-b8d1-533bccf028c9,https://cdn1.suno.ai/6355617c-e42d-49e7-b8d1-533bccf028c9.mp3
+268,one more,chirp-auk,2026-04-01,157.5,10,0,True,0583a3ba-3c1d-4c9b-9593-263a02a8a878,https://cdn1.suno.ai/0583a3ba-3c1d-4c9b-9593-263a02a8a878.mp3
+269,firewall,chirp-auk,2026-04-01,172.3,6,0,True,4822d73f-dff7-4b74-b6f7-551ecdbf6285,https://cdn1.suno.ai/4822d73f-dff7-4b74-b6f7-551ecdbf6285.mp3
+270,password,chirp-auk,2026-04-01,137.1,5,0,True,0bcb28e2-3969-4e08-9472-a8693bbc4756,https://cdn1.suno.ai/0bcb28e2-3969-4e08-9472-a8693bbc4756.mp3
+271,characters,chirp-auk,2026-04-01,152.2,36,1,True,759c0feb-5876-40f9-b334-c8e1ec30e3a5,https://cdn1.suno.ai/759c0feb-5876-40f9-b334-c8e1ec30e3a5.mp3
+272,simulation love,chirp-auk,2026-04-01,173.4,45,1,True,4d1d3aff-3bc3-495b-aea4-b7ad21c3ea29,https://cdn1.suno.ai/4d1d3aff-3bc3-495b-aea4-b7ad21c3ea29.mp3
+273,human,chirp-auk,2026-04-01,178.4,8,1,True,f13f2707-2ddd-44aa-9f26-e030dd6ebdc0,https://cdn1.suno.ai/f13f2707-2ddd-44aa-9f26-e030dd6ebdc0.mp3
+274,algorithm,chirp-auk,2026-04-01,245.0,8,0,True,d5df1b58-e9cc-42dc-909e-d98fae2c31e0,https://cdn1.suno.ai/d5df1b58-e9cc-42dc-909e-d98fae2c31e0.mp3
+275,arabic kpop,chirp-auk,2026-04-01,150.0,29,0,True,dffe5336-796b-4a41-a2a2-b9c6c79c6c0c,https://cdn1.suno.ai/dffe5336-796b-4a41-a2a2-b9c6c79c6c0c.mp3
+276,habibi,chirp-auk,2026-04-01,149.0,12,0,True,e9b4b0fd-0add-4fea-98fe-5c149025b3ca,https://cdn1.suno.ai/e9b4b0fd-0add-4fea-98fe-5c149025b3ca.mp3
+277,tick,chirp-auk,2026-04-01,131.2,10,2,True,024a8a8a-006b-445b-84fc-8a613f20ae6a,https://cdn1.suno.ai/024a8a8a-006b-445b-84fc-8a613f20ae6a.mp3
+278,WE WERE NEVER MEANT TO KNOW THIS MUCH,chirp-auk,2026-04-01,183.9,12,1,True,b231a811-b40e-471a-9fa4-1c09c61ea06d,https://cdn1.suno.ai/b231a811-b40e-471a-9fa4-1c09c61ea06d.mp3
+279,cool chills,chirp-auk,2026-04-01,139.3,9,0,True,6ffce5e4-b5c6-4f6b-8d60-2c0b07d723e0,https://cdn1.suno.ai/6ffce5e4-b5c6-4f6b-8d60-2c0b07d723e0.mp3
+280,almost there,chirp-auk,2026-04-01,91.5,8,0,True,a53d509b-126e-406f-92d7-ae30a571998e,https://cdn1.suno.ai/a53d509b-126e-406f-92d7-ae30a571998e.mp3
+281,dangerous,chirp-auk,2026-03-31,142.8,8,0,True,7875b5ec-0f54-423d-8c4f-5dbc7bd238c9,https://cdn1.suno.ai/7875b5ec-0f54-423d-8c4f-5dbc7bd238c9.mp3
+282,cold metal ig,chirp-auk,2026-03-31,135.1,10,0,True,9723ed0c-29b1-41e8-90d8-deb30fe9e23c,https://cdn1.suno.ai/9723ed0c-29b1-41e8-90d8-deb30fe9e23c.mp3
+283,glitchy,chirp-auk,2026-03-31,171.7,9,0,True,e5e15541-6987-431c-bc6f-a48bb8e5b5e2,https://cdn1.suno.ai/e5e15541-6987-431c-bc6f-a48bb8e5b5e2.mp3
+284,cyberpunk kawaii shit,chirp-auk,2026-03-31,169.0,4,0,False,115e127d-bb34-433f-a30b-aab26152fcba,https://cdn1.suno.ai/115e127d-bb34-433f-a30b-aab26152fcba.mp3
+285,"ok, ig",chirp-auk,2026-03-31,80.5,9,0,True,556c5e85-3740-41e5-8956-ad7392203c2d,https://cdn1.suno.ai/556c5e85-3740-41e5-8956-ad7392203c2d.mp3
+286,dune trap shit,chirp-auk,2026-03-31,79.6,12,0,True,3f2365b4-5581-4979-8907-a8257b7d30fc,https://cdn1.suno.ai/3f2365b4-5581-4979-8907-a8257b7d30fc.mp3
+287,v9,chirp-auk,2026-03-31,179.2,4,0,False,261e1cd9-53e7-4cc9-b5fe-71e0994c94c2,https://cdn1.suno.ai/261e1cd9-53e7-4cc9-b5fe-71e0994c94c2.mp3
+288,v9,chirp-auk,2026-03-31,206.1,1,0,False,6b3c0f18-dde1-4f7a-b9da-9a66ebbc1382,https://cdn1.suno.ai/6b3c0f18-dde1-4f7a-b9da-9a66ebbc1382.mp3
+289,Childich anime intro,chirp-auk,2026-03-30,98.6,14,0,True,47efd93a-6923-441b-96a8-436ce68624ee,https://cdn1.suno.ai/47efd93a-6923-441b-96a8-436ce68624ee.mp3
+290,EPIC ANIME ROCK LETS GOOO,chirp-auk,2026-03-30,125.0,12,0,True,8bab389c-ee02-47f1-9316-26f503025843,https://cdn1.suno.ai/8bab389c-ee02-47f1-9316-26f503025843.mp3
+291,passenger seat,chirp-auk,2026-03-30,105.0,12,0,True,ec65d2e3-d056-475d-9d97-03907993314c,https://cdn1.suno.ai/ec65d2e3-d056-475d-9d97-03907993314c.mp3
+292,passenger seat,chirp-auk,2026-03-30,149.5,7,1,False,4888fecd-9362-4dd9-a61e-c4c3260a3c8b,https://cdn1.suno.ai/4888fecd-9362-4dd9-a61e-c4c3260a3c8b.mp3
+293,Rock or edm idk,chirp-auk,2026-03-30,189.8,12,1,True,ed953cd0-127d-4e1a-9692-13c9fee7b36e,https://cdn1.suno.ai/ed953cd0-127d-4e1a-9692-13c9fee7b36e.mp3
+294,Some netflix Anime intro,chirp-auk,2026-03-30,118.1,20,1,True,92670951-d719-4542-a25e-ab7289d82a47,https://cdn1.suno.ai/92670951-d719-4542-a25e-ab7289d82a47.mp3
+295,Someone asked for edm,chirp-auk,2026-03-30,133.4,18,1,True,40606423-1d05-4be4-873a-4b8871fd8a7a,https://cdn1.suno.ai/40606423-1d05-4be4-873a-4b8871fd8a7a.mp3
+296,Fuck alan walker,chirp-auk,2026-03-30,172.9,18,1,True,79ce7170-24ec-4178-9ae1-aa6bb7757859,https://cdn1.suno.ai/79ce7170-24ec-4178-9ae1-aa6bb7757859.mp3
+297,v8,chirp-auk,2026-03-30,73.6,7,1,False,c8fc7794-d7cb-40ff-8608-08de8c214d96,https://cdn1.suno.ai/c8fc7794-d7cb-40ff-8608-08de8c214d96.mp3
+298,v8,chirp-auk,2026-03-30,61.6,5,0,False,d2721fbb-155e-4020-9981-7d9d7e6cceda,https://cdn1.suno.ai/d2721fbb-155e-4020-9981-7d9d7e6cceda.mp3
+299,Synth that turns into edm,chirp-auk,2026-03-30,138.8,42,3,True,2cf0e491-9998-47d8-959f-48a1afc7c074,https://cdn1.suno.ai/2cf0e491-9998-47d8-959f-48a1afc7c074.mp3
+300,Church edm,chirp-auk,2026-03-30,124.8,23,1,True,c5e0227a-265c-4b0c-a1c2-1243ed50ad76,https://cdn1.suno.ai/c5e0227a-265c-4b0c-a1c2-1243ed50ad76.mp3
+301,Guy doin rnb,chirp-auk,2026-03-30,91.4,16,0,True,3b1d863f-8db5-49f4-b968-9a58eeb8ea77,https://cdn1.suno.ai/3b1d863f-8db5-49f4-b968-9a58eeb8ea77.mp3
+302,Low road type shit,chirp-auk,2026-03-30,81.2,20,2,True,851e8203-e745-4a95-99d2-1bc99814d280,https://cdn1.suno.ai/851e8203-e745-4a95-99d2-1bc99814d280.mp3
+303,"Ignore the second half, but my fav",chirp-auk,2026-03-30,122.1,16,1,True,44dd0f2d-bbb5-469f-8cd6-572a938d8574,https://cdn1.suno.ai/44dd0f2d-bbb5-469f-8cd6-572a938d8574.mp3
+304,track_4ec400b4,chirp-auk,2026-03-30,92.6,5,0,False,68d3effd-dd69-475e-bffd-9ffed5751092,https://cdn1.suno.ai/68d3effd-dd69-475e-bffd-9ffed5751092.mp3
+305,track_4ec400b4,chirp-auk,2026-03-30,32.6,1,0,False,3acd81e4-9f4f-48a4-bec6-b3547cc883ee,https://cdn1.suno.ai/3acd81e4-9f4f-48a4-bec6-b3547cc883ee.mp3
+306,track_4ec400b4,chirp-auk,2026-03-30,62.1,1,0,False,ada4f428-a337-448d-8492-5189c1fd765d,https://cdn1.suno.ai/ada4f428-a337-448d-8492-5189c1fd765d.mp3
+307,track_4ec400b4,chirp-chirp,2026-03-30,60.0,3,0,False,b2bef08e-cf29-493c-a6fc-d0ac88a8d4c0,https://cdn1.suno.ai/b2bef08e-cf29-493c-a6fc-d0ac88a8d4c0.mp3
+308,lumberjack,chirp-auk,2026-03-30,71.0,24,1,True,859cea32-06cc-468d-9c91-89cbe0775dc8,https://cdn1.suno.ai/859cea32-06cc-468d-9c91-89cbe0775dc8.mp3
+309,Rage and screaming,chirp-auk,2026-03-30,55.7,20,1,True,9bcd5852-19ff-432d-a6ec-b1921971ee89,https://cdn1.suno.ai/9bcd5852-19ff-432d-a6ec-b1921971ee89.mp3
+310,Ariana Grande doin edm,chirp-auk,2026-03-30,144.0,18,1,True,e4a1e7bd-f762-4024-b37b-20e530b1fba8,https://cdn1.suno.ai/e4a1e7bd-f762-4024-b37b-20e530b1fba8.mp3
+311,Ariana Grande in the disco,chirp-auk,2026-03-30,131.6,20,1,True,b46b3d1a-1ac6-4267-8cb4-265252b7c957,https://cdn1.suno.ai/b46b3d1a-1ac6-4267-8cb4-265252b7c957.mp3
+312,Sza chillin,chirp-auk,2026-03-30,84.6,16,1,True,81b5a4a9-0212-4643-8cea-166a8ec8bb9a,https://cdn1.suno.ai/81b5a4a9-0212-4643-8cea-166a8ec8bb9a.mp3
+313,Old money ,chirp-auk,2026-03-30,85.0,10,0,True,d7ef198a-c78e-4594-a2f9-6bf273be6dd7,https://cdn1.suno.ai/d7ef198a-c78e-4594-a2f9-6bf273be6dd7.mp3
+314,Type shit people vibed on in 2010,chirp-auk,2026-03-30,98.8,16,1,True,bc40e35e-6fc2-4558-b993-924dbea2dfee,https://cdn1.suno.ai/bc40e35e-6fc2-4558-b993-924dbea2dfee.mp3
+315,DOPAMINE DEALER,chirp-auk,2026-03-30,85.8,32,1,True,3c0799d7-871e-40c4-b717-f065c44a3cf9,https://cdn1.suno.ai/3c0799d7-871e-40c4-b717-f065c44a3cf9.mp3
+316,Doja cat punkin daft or maybe creatin tyler idk,chirp-auk,2026-03-30,73.7,18,1,True,0c6a3b54-b8be-4d93-b081-bf8dfb1cd080,https://cdn1.suno.ai/0c6a3b54-b8be-4d93-b081-bf8dfb1cd080.mp3
+317,"Lazy stuff, the weeknd goin chill",chirp-auk,2026-03-30,74.8,18,0,True,45ad9e4b-6d34-4f83-9861-56660d880e39,https://cdn1.suno.ai/45ad9e4b-6d34-4f83-9861-56660d880e39.mp3
+318,v1,chirp-auk,2026-03-30,114.0,8,1,False,6d2d8860-fcc3-4b19-b7f6-92456d8023da,https://cdn1.suno.ai/6d2d8860-fcc3-4b19-b7f6-92456d8023da.mp3
+319,v1,chirp-auk,2026-03-30,92.6,5,1,False,f0179666-26e0-404e-8eab-31891a720c7c,https://cdn1.suno.ai/f0179666-26e0-404e-8eab-31891a720c7c.mp3
+320,v1,chirp-fenix,2026-03-30,60.0,36,1,False,4ec400b4-024b-4147-8ad9-466b2601474d,https://cdn1.suno.ai/4ec400b4-024b-4147-8ad9-466b2601474d.mp3
+321,v1,chirp-fenix,2026-03-30,60.0,18,1,False,4a527163-0b33-4aed-93b5-c17633d8f031,https://cdn1.suno.ai/4a527163-0b33-4aed-93b5-c17633d8f031.mp3
+322,Burn It All Down,chirp-auk,2026-03-29,115.3,8,0,False,fdb3f883-25cb-4787-a0ec-9b3bb3780222,https://cdn1.suno.ai/fdb3f883-25cb-4787-a0ec-9b3bb3780222.mp3
+323,Burn It All Down,chirp-auk,2026-03-29,141.2,4,0,False,aba7daab-bedd-42fa-a6f7-706e85c02420,https://cdn1.suno.ai/aba7daab-bedd-42fa-a6f7-706e85c02420.mp3
+324,Bite Through the Floor,chirp-fenix,2026-03-29,60.0,7,1,False,5010dbe8-32c4-45f7-838f-1cb65eacbf0c,https://cdn1.suno.ai/5010dbe8-32c4-45f7-838f-1cb65eacbf0c.mp3
+325,Bite Through the Floor,chirp-fenix,2026-03-29,60.0,5,1,False,f4e3de43-21c7-4a38-bed0-daec7c6f3c5c,https://cdn1.suno.ai/f4e3de43-21c7-4a38-bed0-daec7c6f3c5c.mp3
+326,Fallout to Faith,chirp-auk,2026-03-29,254.5,3,0,False,2bcf1c0c-4db7-4b04-8cdf-2fe4c9f0171b,https://cdn1.suno.ai/2bcf1c0c-4db7-4b04-8cdf-2fe4c9f0171b.mp3
+327,Fallout to Faith,chirp-auk,2026-03-29,197.5,3,0,False,9e7e98ae-572c-4226-aa23-06b5bc65d990,https://cdn1.suno.ai/9e7e98ae-572c-4226-aa23-06b5bc65d990.mp3
+328,Fallout to Faith,chirp-fenix,2026-03-29,60.0,4,0,False,47bd8084-45dc-4f55-a814-bc637001ef96,https://cdn1.suno.ai/47bd8084-45dc-4f55-a814-bc637001ef96.mp3
+329,Fallout to Faith,chirp-fenix,2026-03-29,60.0,4,0,False,b54256d2-e5a1-4516-964b-78a56b4748bc,https://cdn1.suno.ai/b54256d2-e5a1-4516-964b-78a56b4748bc.mp3
+330,World Flip Collage,chirp-auk,2026-03-29,164.8,6,0,False,e81cc4d4-66cd-4689-a161-4ced8a718494,https://cdn1.suno.ai/e81cc4d4-66cd-4689-a161-4ced8a718494.mp3
+331,World Flip Collage,chirp-auk,2026-03-29,120.0,2,0,False,29606f34-69aa-4cd7-8717-d50ec3e330fb,https://cdn1.suno.ai/29606f34-69aa-4cd7-8717-d50ec3e330fb.mp3
+332,Worlds In A Second,chirp-fenix,2026-03-29,60.0,3,1,False,b0b6dba1-8850-4b93-8273-6e3f1374e99a,https://cdn1.suno.ai/b0b6dba1-8850-4b93-8273-6e3f1374e99a.mp3
+333,Worlds In A Second,chirp-fenix,2026-03-29,60.0,7,1,False,917f55c6-e1e6-4cc5-94d3-f99e5bed5744,https://cdn1.suno.ai/917f55c6-e1e6-4cc5-94d3-f99e5bed5744.mp3
+334,WASTE YOUR TIME (AND YOU'LL LIKE IT) - Part 2,chirp-auk,2026-03-24,133.8,2,0,False,bec69e69-8513-44e3-924d-08787ff301a7,https://cdn1.suno.ai/bec69e69-8513-44e3-924d-08787ff301a7.mp3
+335,WASTE YOUR TIME (AND YOU'LL LIKE IT) - Part 2,chirp-auk,2026-03-24,62.0,0,0,False,2d4aa3d4-9a1c-4377-a31c-7f0f3b72891a,https://cdn1.suno.ai/2d4aa3d4-9a1c-4377-a31c-7f0f3b72891a.mp3
+336,WASTE YOUR TIME (AND YOU'LL LIKE IT) - Part 2,chirp-crow,2026-03-24,60.0,4,1,False,764e106c-bb26-48d1-8b31-e7a4af5b7839,https://cdn1.suno.ai/764e106c-bb26-48d1-8b31-e7a4af5b7839.mp3
+337,WASTE YOUR TIME (AND YOU'LL LIKE IT) - Part 2,chirp-crow,2026-03-24,60.0,3,0,False,48cf3b75-de84-4b81-972d-c1cad25761c0,https://cdn1.suno.ai/48cf3b75-de84-4b81-972d-c1cad25761c0.mp3
+338,WASTE YOUR TIME (AND YOU'LL LIKE IT) - Part 2,chirp-auk,2026-03-24,68.6,1,1,False,065721af-b1ca-4ae8-9577-5809712eb8aa,https://cdn1.suno.ai/065721af-b1ca-4ae8-9577-5809712eb8aa.mp3
+339,WASTE YOUR TIME (AND YOU'LL LIKE IT) - Part 2,chirp-auk,2026-03-24,71.4,0,0,False,0771ef98-5537-4215-bb70-cff3fd8e9100,https://cdn1.suno.ai/0771ef98-5537-4215-bb70-cff3fd8e9100.mp3
+340,WASTE YOUR TIME (AND YOU'LL LIKE IT) - Part 2,chirp-crow,2026-03-24,60.0,3,1,False,c8fe4d8d-1fc3-4a30-97d4-979b1941ebc0,https://cdn1.suno.ai/c8fe4d8d-1fc3-4a30-97d4-979b1941ebc0.mp3
+341,WASTE YOUR TIME (AND YOU'LL LIKE IT) - Part 2,chirp-crow,2026-03-24,60.0,3,0,False,791b6f00-7ba6-4901-831d-c3728bf47b96,https://cdn1.suno.ai/791b6f00-7ba6-4901-831d-c3728bf47b96.mp3
+342,WASTE YOUR TIME (AND YOU'LL LIKE IT),chirp-auk,2026-03-24,215.6,1,0,False,e02f8fbc-423b-4b7f-9865-15d0f071dd1b,https://cdn1.suno.ai/e02f8fbc-423b-4b7f-9865-15d0f071dd1b.mp3
+343,WASTE YOUR TIME (AND YOU'LL LIKE IT),chirp-auk,2026-03-24,226.2,2,1,False,b4299cbb-75d0-4ebe-b364-d384dd18e51c,https://cdn1.suno.ai/b4299cbb-75d0-4ebe-b364-d384dd18e51c.mp3
+344,WASTE YOUR TIME (AND YOU'LL LIKE IT),chirp-crow,2026-03-24,60.0,5,1,False,dfb04e4f-12d3-4c63-9ff2-6a5f7eda8859,https://cdn1.suno.ai/dfb04e4f-12d3-4c63-9ff2-6a5f7eda8859.mp3
+345,WASTE YOUR TIME (AND YOU'LL LIKE IT),chirp-crow,2026-03-24,60.0,4,1,False,13225d94-c3e0-4f44-b6a3-e5bce97c8c21,https://cdn1.suno.ai/13225d94-c3e0-4f44-b6a3-e5bce97c8c21.mp3
+346, BLINDING FEELINGS ,chirp-auk,2026-03-24,104.7,4,1,False,1ab85aa4-f54d-442c-9f2b-2e0da0a02e48,https://cdn1.suno.ai/1ab85aa4-f54d-442c-9f2b-2e0da0a02e48.mp3
+347,bruh,chirp-auk,2026-03-24,63.6,18,2,True,b4d9cedd-69b9-4b4d-867b-1a5de182a01a,https://cdn1.suno.ai/b4d9cedd-69b9-4b4d-867b-1a5de182a01a.mp3
+348, BLINDING FEELINGS ,chirp-crow,2026-03-24,60.0,23,1,False,55d94b17-a611-43cf-a304-eca2134296ac,https://cdn1.suno.ai/55d94b17-a611-43cf-a304-eca2134296ac.mp3
+349, BLINDING FEELINGS ,chirp-crow,2026-03-24,60.0,29,1,False,817ebb28-b243-4a37-a33c-0494c33a10cd,https://cdn1.suno.ai/817ebb28-b243-4a37-a33c-0494c33a10cd.mp3
+350,THE THINKER (WHO NEVER FINISHES ANYTHING),chirp-auk,2026-03-24,72.6,5,0,False,65194a6d-2710-4e28-acf1-b6588582a31d,https://cdn1.suno.ai/65194a6d-2710-4e28-acf1-b6588582a31d.mp3
+351,THE THINKER (WHO NEVER FINISHES ANYTHING),chirp-auk,2026-03-24,106.4,0,0,False,a8711cf7-416c-469b-b626-1f4a8d796ea7,https://cdn1.suno.ai/a8711cf7-416c-469b-b626-1f4a8d796ea7.mp3
+352,THE THINKER (WHO NEVER FINISHES ANYTHING),chirp-crow,2026-03-24,60.0,5,1,False,66bd4508-242e-4463-a59d-b4beb2702312,https://cdn1.suno.ai/66bd4508-242e-4463-a59d-b4beb2702312.mp3
+353,THE THINKER (WHO NEVER FINISHES ANYTHING),chirp-crow,2026-03-24,60.0,5,1,False,ce18d81f-0200-456e-b111-a444e2d7b921,https://cdn1.suno.ai/ce18d81f-0200-456e-b111-a444e2d7b921.mp3
+354,(untitled),chirp-auk,2026-03-24,82.7,3,1,False,ba67fbc8-c491-4234-b05f-908c4224a213,https://cdn1.suno.ai/ba67fbc8-c491-4234-b05f-908c4224a213.mp3
+355,(untitled),chirp-auk,2026-03-24,65.0,4,1,False,533f3ff8-c215-43f1-9ba9-f1e552dedd20,https://cdn1.suno.ai/533f3ff8-c215-43f1-9ba9-f1e552dedd20.mp3
+356,(untitled),chirp-crow,2026-03-24,60.0,6,1,False,280990f4-b370-4b0e-8835-a981b34f961a,https://cdn1.suno.ai/280990f4-b370-4b0e-8835-a981b34f961a.mp3
+357,(untitled),chirp-crow,2026-03-24,60.0,9,1,False,3cffc918-1d5b-4b21-ab93-970a0485bbf1,https://cdn1.suno.ai/3cffc918-1d5b-4b21-ab93-970a0485bbf1.mp3
