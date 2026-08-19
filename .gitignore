@@ -9,3 +9,4 @@ __pycache__/
 *.wav
 songs/
 export/audio_cache/
+export/art_cache/

@@ -1,0 +1,108 @@
+# Best Of — favorites & greats
+
+Every track flagged favorite, iconic, or great-vibe. The signature catalog.
+
+**51 tracks.** Generated from `ratings.csv`.
+
+- **Chrome Bloom** ★ — action, replay high · `#340` · https://suno.com/song/7c404076-cdb9-432d-9c42-6f450a5e51ed
+  - very good and sounds great; anime battle theme; should invest in it more
+- **Empress** ★ — action, replay high · `#273` · https://suno.com/song/7f16a678-8f47-40ae-ad1e-64a89e15562d
+  - slow intro but great overall; anime fight mood, night club (major ok - action/club not dark)
+- **Psylocke** ★ — battle, replay high · `#186` · https://suno.com/song/0d3aae25-3ea1-411f-8f4a-9d542a88e2cb
+  - one of his favorites; active night-ish, battle style
+- **simulation love** ★ — catchy, replay high · `#235` · https://suno.com/song/4d1d3aff-3bc3-495b-aea4-b7ad21c3ea29
+  - ONE OF HIS ULTIMATE FAVORITES; 'idk why, the chorus really hit'; 45 plays = most-played v4.5 track; catchy chorus + major key
+- **Dopamine Highway** ★ — club, replay high · `#286` · https://suno.com/song/7c774fea-ee07-4401-b2d0-ff850a232db2
+  - one of his favs; clubish, active, likes it
+- **Kitchen Light** ★ — club, replay high · `#275` · https://suno.com/song/52cde8ba-946a-4b8c-bcad-ffabd920df93
+  - one of his favs, loves it; 'loop kind for me' (loops it); 45 plays; this minor take is the keeper
+- **Little Trap** ★ — club, replay high · `#341` · https://suno.com/song/cb3a2b8f-2c2e-48e9-9678-1cd36a40e52c
+  - great; likes it, K-pop-ish and sounds cool
+- **Silk** ★ — club, replay high · `#214` · https://suno.com/song/a5d94ae8-95fe-4938-8a89-b817d4562df5
+  - loved it; great psychedelic K-pop/club experience; half-time DnB breakbeat bridge was epic
+- **Sugar Crash** ★ — club, replay high · `#284` · https://suno.com/song/6ec16738-fd10-469a-aeaf-5d4fda7ae708
+  - 'great'; clubish, chill and soft
+- **Sweet** ★ — club, replay high · `#331` · https://suno.com/song/c7e2032c-3fc2-4ef1-98a8-27af83010817
+  - great; enjoyable, active club track
+- **Throne** ★ — club, replay high · `#298` · https://suno.com/song/a9690a2d-3699-482d-9313-ba5317518b92
+  - 'great'; club active, weird intro but works (power-fantasy in minor)
+- **Wasabi** ★ — club, replay high · `#300` · https://suno.com/song/d57e9004-d63e-4c75-812b-e533323f84d2
+  - one of his favs; active clubish
+- **Soft Villain** ★ — dark, replay high · `#222` · https://suno.com/song/5ce0bfd3-8dbd-4ede-bbac-928848105183
+  - very minimal but deeply dark with very good drops; really likes it; best at night in Weeknd mood
+- **Venom Tastes Sweet** ★ — dark, replay high · `#244` · https://suno.com/song/e85bf589-68a3-4108-8fd7-444732892be1
+  - the drop + chorus are GREAT, rest good; upgraded to great; 5:15 (long but earns it)
+- **Kerosene Disco** ★ — disco, replay high · `#103` · https://suno.com/song/a8b31475-e247-4601-90c9-ca80b6281359
+  - peak, loves it, ALWAYS keeps it on regardless of mood = rare non-mood-dependent everyday favorite
+- **passenger seat** ★ — dreamy, replay high · `#8` · https://suno.com/song/ec65d2e3-d056-475d-9d97-03907993314c
+  - OG/standout; nighttime-daydream R&B; loves it despite usually not clicking with R&B; rap section is the weak part
+- **Broken Little Dam** ★ — emotional, replay high · `#328` · https://suno.com/song/9149b1b3-ec2b-4e3b-9a8e-db0c89f74ed1
+  - Weeknd/R&B type vibe; actually great, likes it
+- **cool chills** ★ — emotional, replay high · `#164` · https://suno.com/song/6ffce5e4-b5c6-4f6b-8d60-2c0b07d723e0
+  - emotional night-club; pretty, just below peak; loves it
+- **Current** ★ — emotional, replay high · `#170` · https://suno.com/song/e01f3b4f-7c61-44f8-af5f-5291177b08d8
+  - emotional funky weeknd-ish r&b; loves it, enjoyable, feels happy
+- **Letter** ★ — emotional, replay high · `#165` · https://suno.com/song/d337f28a-b115-4fa1-b162-013e72f3b972
+  - emotional, very good, weeknd-ish; loves it
+- **Rearview** ★ — emotional, replay high · `#343` · https://suno.com/song/f973ec8c-f2c5-4b71-93e0-26b89690e6ba
+  - funky night-ish, really good, Weeknd mood — great emotional funky; likes it a lot
+- **Red Eye** ★ — emotional, replay high · `#224` · https://suno.com/song/b2fcef77-d86a-40b1-bd83-f43869602e5f
+  - digs it; hopeful, emotional Weeknd mood; great R&B mood
+- **Revision Nine** ★ — emotional, replay high · `#162` · https://suno.com/song/a6eb1e5e-f64b-4ccd-9f95-5e4afce5d4ae
+  - loves it; night emotional + hero-drama mode
+- **Closer** ★ — epic, replay high · `#249` · https://suno.com/song/b7c8cce9-ff8f-4a5a-b5bc-da679a79ecf4
+  - one of his favorites; feels epic, main-character theme, desert-ish; 29 plays
+- **EPIC ANIME ROCK LETS GOOO** ★ — epic, replay high · `#125` · https://suno.com/song/8bab389c-ee02-47f1-9316-26f503025843
+  - loves it, one of his favs; epic anime rock. Most compressed track (8dB) yet a favorite = dynamics irrelevant to taste
+- **Iron Aria** ★ — epic, replay high · `#33` · https://suno.com/song/bd48fc68-4ea7-4a6f-9112-1e53577682ef
+  - iconic, loves it; first 1-2min typical but the switch from there is WOW
+- **arabic kpop** ★ — folklore, replay high · `#309` · https://suno.com/song/dffe5336-796b-4a41-a2a2-b9c6c79c6c0c
+  - one of his OGs; kpop-folklore fusion, fun; 'great'; 29 plays
+- **Desert Chants** ★ — folklore, replay high · `#248` · https://suno.com/song/40c4c670-26ee-499d-83d5-255fce66fd65
+  - nice folklore-themed house; enjoyable, 'great one'; Arabic/folklore lane
+- **Fake it** ★ — folklore, replay high · `#310` · https://suno.com/song/0651f873-6823-4e5a-891a-32fe79182e99
+  - same as arabic kpop (309) - OG kpop-folklore fusion, great
+- **Medina** ★ — folklore, replay high · `#287` · https://suno.com/song/61ac6990-051e-4ca0-854a-403cbb96a9ea
+  - very good; funky+folklore fusion, gorillaz mood; loves it (Arabic favorite lane)
+- **Multi Custome** ★ — fun, replay high · `#17` · https://suno.com/song/f059db18-8eb8-45e1-ae84-a1e6f64e64cb
+  - loves it, iconic, fun+interesting; 'when I want to enjoy some cool work'
+- **Daylight Drag** ★ — funky, replay high · `#212` · https://suno.com/song/2a1985d1-7bed-4da4-95ba-c28812064e88
+  - one of his favorites; funky and dark simultaneously, enjoyable, loved; somehow optimistic
+- **Yalla** ★ — funky, replay high · `#58` · https://suno.com/song/4ec45eda-6408-40fb-a196-565001dec4d1
+  - loves it; funky; 'superhero enjoying his life after performing great' = triumphant victory-lap vibe
+- **Sufi's in the Club** ★ — fusion, replay high · `#98` · https://suno.com/song/39c2486b-97b4-44d4-bd65-c996b4557004
+  - loves it; sufi-club fusion experiment that landed; 16 plays
+- **Signal Girl** ★ — happy, replay high · `#50` · https://suno.com/song/aa96cbbe-7bb4-44ba-ac26-010831a3cffc
+  - loves it, kpop happy moving-club vibe; MAJOR-KEY FAVORITE - breaks the major=bad rule; key MATCHES the happy mood
+- **Bills** ★ — heroic, replay high · `#25` · https://suno.com/song/357b318e-fc49-4ac2-946f-f6dff31aeeb0
+  - loves it, iconic; THIS is what 'heroic' should feel like (vs Footnotes which failed it); cool switches+dynamics; presenting-hero vibe
+- **Dernier Signal** ★ — heroic, replay high · `#130` · https://suno.com/song/9d7dcfa0-4f5d-4356-a53d-e7fe5d98ba87
+  - one of his favs, great one; heroic. NOTE major-key AND 4:44 long yet a fav — a well-executed heroic can work in major; epic length can sustain
+- **Everywhere** ★ — heroic, replay high · `#337` · https://suno.com/song/ad365930-88ae-4b85-837e-abba6dfbf3d7
+  - loves it; actually great and heroic
+- **Ghostlight** ★ — heroic, replay high · `#355` · https://suno.com/song/7134ca90-f299-4c78-b54e-30a34df4389d
+  - one of his favorites — heroic, high stakes, really great; twin of #337 Everywhere which also landed
+- **Ignore the second half, but my fav** ★ — heroic, replay high · `#346` · https://suno.com/song/44dd0f2d-bbb5-469f-8cd6-572a938d8574
+  - one of his favorites and heroic; preserve the favorite first half, ignore/edit the second half
+- **Mezoued** ★ — heroic, replay high · `#264` · https://suno.com/song/5566c673-fc2c-4b38-84df-957d75dd4970
+  - his FAVORITE Arabic-style folk-club song; feels heroic clubish; #1 most-played (47)
+- **Na na na** ★ — heroic, replay high · `#265` · https://suno.com/song/6355617c-e42d-49e7-b8d1-533bccf028c9
+  - one of his favorites; feels heroic (subtly, even if hard to see)
+- **Some netflix Anime intro** ★ — heroic, replay high · `#161` · https://suno.com/song/92670951-d719-4542-a25e-ab7289d82a47
+  - one of his favs, super cool, heroic; anime intro; 20 plays. Another MAJOR heroic that works
+- **Pastel** ★ — house, replay high · `#66` · https://suno.com/song/1eb34f05-4e8f-4854-80f0-6fa68dd3350e
+  - favorite; iconic pro-house nice vibe, versatile (works in my situations); on repeat
+- ** BLINDING FEELINGS ** ★ — hype, replay high · `#14` · https://suno.com/song/817ebb28-b243-4a37-a33c-0494c33a10cd
+  - loved it; 'SCA locking in to drop a trap song'; only 60s + old model -> REPLICATE on v4.5
+- **Villain Now** ★ — menace, replay high · `#15` · https://suno.com/song/0101b3dd-3da0-4359-aa78-f63e03dc4c02
+  - loves it; 'looking down on people' power fantasy; final drop is what sold him
+- **firewall** ★ — night, replay high · `#221` · https://suno.com/song/4822d73f-dff7-4b74-b6f7-551ecdbf6285
+  - one of his first-era favorites; loves it; night-ish
+- **Nine, Ten** ★ — night, replay high · `#101` · https://suno.com/song/a2b2df5e-1500-4f89-bf6a-b6917f0f0b90
+  - overlooked before; actually peak, nice night-ish vibe
+- **DOPAMINE DEALER** ★ — punk, replay high · `#56` · https://suno.com/song/3c0799d7-871e-40c4-b717-f065c44a3cf9
+  - one of his first favorites; punk-club type; loves it, hears it for that vibe
+- **'Oud melodies** ★ — reflective, replay high · `#93` · https://suno.com/song/18f7ef37-f5ec-40c8-8ae8-06a8b30614b1
+  - favorite; has a message + a vibe; 'serious gorillaz mode'; reflection-mode listening; oud/Arabic (20 plays)
+- **Low road type shit** ★ — rnb, replay high · `#329` · https://suno.com/song/851e8203-e745-4a95-99d2-1bc99814d280
+  - great R&B track; loves it

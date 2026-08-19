@@ -1,0 +1,60 @@
+{
+ "00-best-of": {
+  "id": "6daa4024-4df9-4ba5-9630-4eabc245a274",
+  "title": "Best Of \u2014 favorites & greats",
+  "url": "https://suno.com/playlist/6daa4024-4df9-4ba5-9630-4eabc245a274",
+  "sent": 51,
+  "landed": 50,
+  "missing": [
+   "817ebb28-b243-4a37-a33c-0494c33a10cd"
+  ]
+ },
+ "01-lead": {
+  "id": "9b027962-8a29-4e69-95df-5f09f6d8deb8",
+  "title": "Lead \u2014 the album",
+  "url": "https://suno.com/playlist/9b027962-8a29-4e69-95df-5f09f6d8deb8",
+  "sent": 11,
+  "landed": 11,
+  "missing": []
+ },
+ "02-night-drive": {
+  "id": "293d4c85-59bb-466c-bac0-836a13a7fab2",
+  "title": "Night Drive",
+  "url": "https://suno.com/playlist/293d4c85-59bb-466c-bac0-836a13a7fab2",
+  "sent": 19,
+  "landed": 19,
+  "missing": []
+ },
+ "03-folklore-fusion": {
+  "id": "db581216-6382-46ab-81bc-fa465a181638",
+  "title": "Folklore Fusion",
+  "url": "https://suno.com/playlist/db581216-6382-46ab-81bc-fa465a181638",
+  "sent": 11,
+  "landed": 11,
+  "missing": []
+ },
+ "04-club": {
+  "id": "e38963df-0feb-4f8e-ad42-d1017dcac08d",
+  "title": "Club",
+  "url": "https://suno.com/playlist/e38963df-0feb-4f8e-ad42-d1017dcac08d",
+  "sent": 17,
+  "landed": 17,
+  "missing": []
+ },
+ "05-boss-reel": {
+  "id": "694c0e5c-d70e-49c5-8b92-a07553101838",
+  "title": "Boss Reel (sync)",
+  "url": "https://suno.com/playlist/694c0e5c-d70e-49c5-8b92-a07553101838",
+  "sent": 10,
+  "landed": 10,
+  "missing": []
+ },
+ "06-fight-reel": {
+  "id": "e102966b-c3c9-4358-abcd-24c1c05344db",
+  "title": "Fight Reel (sync)",
+  "url": "https://suno.com/playlist/e102966b-c3c9-4358-abcd-24c1c05344db",
+  "sent": 13,
+  "landed": 13,
+  "missing": []
+ }
+}

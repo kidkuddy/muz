@@ -52,6 +52,33 @@ tracks that are HAPPY / funky / club / kpop are fine and can even be favorites (
 Liquid Hour, Kitchen Light = good). Rule: **minor for dark/emotional, major for happy/upbeat.** A key/mood mismatch is the real dud
 signal — so don't fast-flag a major-key *funk/fun* track as a likely dud. EXCEPTION: a *well-executed* major heroic can still land (Dernier Signal = major, heroic, favorite) — the rule is a tendency, not a law; minor is just the safer bet for dark/heroic.
 
+**KEY↔MOOD, SHARPENED by the 285–299 batch (15 Aug) — a mismatch costs you the *favorite*, not the track.**
+The batch was pre-analyzed and four tracks were flagged as likely duds on key/mood mismatch before he listened.
+Three of the four came back `good`: #288 Already Know (dark-trap brief → D# major, air −31 — flagged as the
+*strongest* dud signal in the batch) → `good`, drive, `static;night`; #294 Neon Rain Name (brief explicitly asked
+minor at 150 → D# major at 118) → `good`, sync-fight; #297 Neon Goes Black (dark chase brief → C major) → `good`,
+`recheck`. Only #292 was `bad`, and it was `dup;soulless` — mismatch was not doing the work there.
+**So mismatch does not predict `bad`. It predicts ceiling.** All three mismatched tracks stopped at `publish=maybe`
+with low/mid replay and no `favorite` — none was a signature. Meanwhile all three tracks in the batch that reached
+`publish=yes` + `replay=high` (#286 F min, #287 E min, #298 C min) were minor AND hit their brief's key.
+Restated: **key/mood match is a necessary condition for signature, not a filter for listenable.** A mismatched dark
+brief usually still renders an enjoyable track — it just lands in a *different lane* than intended (drive/sync-fight
+instead of dark), which is why it reads `good` but never `great` per GOOD vs GREAT below.
+
+**Corollary — minor does not rescue a track either.** #285 Clockwise Carousel was the one variable-controlled test:
+its #269 sibling was `mid`/`too-happy` and this take rendered *minor* as wanted. Still `mid`, still `too-happy`.
+Key is a ceiling condition on both sides; it is not a cause of quality.
+
+**Standing caution for pre-reads:** on this batch the metrics scored 2/2 on the skips, 1/4 on the dud flags, and
+missed in both directions on the winners (#286 flagged narrow-stereo → `favorite`; #299 called the healthiest
+balance in the batch → `mid`, `girly;forgettable`). The "predicts bad well, predicts good poorly" note above is now
+too generous — it predicts **bad poorly too** once key/mood is the only evidence. Trust the meter on muffled+dull
+top (#288's air −31 did surface as `static`), not on key.
+
+**Tempo-detector caution, confirmed by #332:** Silence Strategy was prompted at 78 BPM and the analyzer reported
+152 BPM, yet he heard it as slow, chill R&B and liked it very much. The detector can count a half-time groove in
+double-time. Do not call a slow brief failed from detected BPM alone; perceived pocket outranks the number.
+
 **GOOD vs GREAT (his own words):** `good` = enjoyable. `great`/`favorite` = it makes him **RELATE** — a felt personal connection, not just a nice listen ("great needs to make me relate, this one is just enjoyable"). This is why the favorites/high-replay cluster on emotional-relatable + personal tracks, and why a technically-fine club track stays `good`, never `great`. Publishing tiers should respect this: enjoyable ≠ signature.
 
 **Rap nuance (refined):** a rap *section* dropped into an otherwise-melodic song drags it (`rap-dip` — dune trap, both weak passenger-seat takes). BUT rap/trap as the *whole genre*, done well, can work (#105 Quiet = rap/trap, liked, his best sibling). So: no rap *breaks* in melodic songs; a committed rap/trap track is fine.
@@ -71,7 +98,7 @@ cold-emotional/after-hours lane, the sub-100 crawl carries the intimacy — the 
 `sync-scene` cinematic/ambient scene · `party` · `drive` night drive · `focus` work/study · `comfort` emotional-security / mood-repair soothing · `reflection` introspective/deep-listen (e.g. Oud melodies) · `victory` triumphant afterglow / post-win celebration (e.g. Yalla) · `lead` strong enough to be a standalone lead listen (the die-on-hill ones)
 
 **flags** (`;`-joined, multi):
-`slow-burn` late payoff / patience tax · `generic` interchangeable in its genre · `genre-fusion` distinctive blend ·
+`slow-burn` late payoff / patience tax · `generic` interchangeable in its genre · `genre-fusion` distinctive blend · `folklore` Arabic/Tunisian folk fusion (a strong favorite-lane) ·
 `strong-character` distinct vocal/attitude identity · `theatrical` orchestral/dramatic · `stakes` real emotional stakes (rare, valuable) · `has-message` substance/meaning, says something (rare, valuable) ·
 `favorite` personal standout / OG · `catchy-hook` · `great-hook` · `great-vibe` · `great-buildup` · `great-drop` · `great-transition` ·
 `great-bridge` · `great-ending` · `good-melody` · `interesting` · `basic-melody` · `basic-bass` · `static` no harmonic movement ·
@@ -81,7 +108,7 @@ cold-emotional/after-hours lane, the sub-100 crawl carries the intimacy — the 
 `not-for-me` genre/type mismatch · `cringe` actively cringe/dislikes the style · `failed-concept` engine missed the brief (e.g. "heroic") ·
 `weeknd-vibe` cold emotional After-Hours lane · `emotional` real emotional weight · `heroic` triumphant/hero energy ·
 `great-dynamics` strong dynamic switches · `dated-drop` 2014-style dated EDM drop · `reference` a "done right" exemplar to emulate (e.g. Bills = heroic) ·
-`lost-focus` failed to hold attention mid-listen (engagement negative) · `forgettable` pleasant but doesn't stick · `soulless` emotionally empty, no soul · `girly` reads girly/dramatic (a negative for his aesthetic) · `disney` disney-ish/childish belted hook (a negative) · `different-model` chirp-fenix = v5.5, NOT the working v4.5 model — exclude · `beautiful` pretty/emotional aesthetic · `punk` punk-club energy · `club` club-style · `rock` rock/rocky · `house` house/pro-house · `cool-samples` standout sample work · `dup` alt take/redo of another track (note which take to keep) · `sample` built as a sample/remix of another track · `failed-reproduce` attempt to reproduce another song that missed the target vibe · `defer` handle later · `random` chaotic/too-random · `different-genre` off his usual lane but works · `rap-genre` full rap/trap track (works, unlike a rap-dip break) · `sample-source` harvest-for-samples candidate · `instrumental`
+`lost-focus` failed to hold attention mid-listen (engagement negative) · `forgettable` pleasant but doesn't stick · `soulless` emotionally empty, no soul · `girly` reads girly/dramatic (a negative for his aesthetic) · `disney` disney-ish/childish belted hook (a negative) · `different-model` chirp-fenix = v5.5, NOT the working v4.5 model — exclude · `beautiful` pretty/emotional aesthetic · `punk` punk-club energy · `club` club-style · `rock` rock/rocky · `house` house/pro-house · `cool-samples` standout sample work · `dup` alt take/redo of another track (note which take to keep) · `sample` built as a sample/remix of another track · `failed-reproduce` attempt to reproduce another song that missed the target vibe · `defer` handle later · `random` chaotic/too-random · `different-genre` off his usual lane but works · `rap-genre` full rap/trap track (works, unlike a rap-dip break) · `sample-source` harvest-for-samples candidate ·  · `optimistic` bright/uplifting under a dark surface · `psychedelic` trippy/psych textures · `minimal` sparse-but-effective · `great-bass` standout bassline · `weak-hook` weak/forgettable hook · `early-era` from his first-era generations · `harsh` ear-hurting · `taylor-swift-ish` girly pop cousin (negative) · `too-happy` over-happy/saccharine (off-putting to him) · `happy-edm` overly-hopeful EDM (a dislike) · `familiar` feels like his other songs (generic cousin) · `808` prominent 808 feel · `short` under ~90s · `instrumental`
 
 **process flags** (not quality — workflow markers):
 `recheck` rated under low focus/confidence → re-serve later for a consistency pass · `experiment` throwaway test ·
